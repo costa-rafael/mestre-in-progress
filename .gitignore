@@ -1,0 +1,6 @@
+# Dados pessoais e estado local: nunca publicar
+data/*
+!data/programs.json
+!data/funding_pt.md
+__pycache__/
+.DS_Store

@@ -1,0 +1,36 @@
+{
+ "nome": "O teu nome",
+ "nacionalidade": "Cidadão UE",
+ "residencia": "Cidade, País",
+ "email_relatorio": "tu@example.com",
+ "licenciatura": {
+  "curso": "",
+  "instituicao": "",
+  "ects": 180,
+  "inicio": "AAAA-MM",
+  "conclusao_prevista": "AAAA-MM",
+  "media": null,
+  "media_escala": "0-20",
+  "ects_matematica": null,
+  "ucs_relevantes": []
+ },
+ "experiencia": [],
+ "premios": [],
+ "competencias": [],
+ "idiomas": {
+  "ingles": ""
+ },
+ "lacunas_provaveis": [],
+ "preferencias": {
+  "inicio": "Setembro 2027",
+  "areas": [
+   "Cibersegurança"
+  ],
+  "financiamento": [
+   "erasmus_mundus",
+   "tuition_free",
+   "low_tuition",
+   "portugal"
+  ]
+ }
+}

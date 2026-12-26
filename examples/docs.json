@@ -1,0 +1,57 @@
+{
+ "ingles": {
+  "nome": "Certificado de inglês (IELTS/TOEFL/Cambridge)",
+  "estado": "falta",
+  "notas": ""
+ },
+ "transcricoes": {
+  "nome": "Transcrições / certidão de notas",
+  "estado": "falta",
+  "notas": ""
+ },
+ "cartas": {
+  "nome": "Cartas de recomendação",
+  "estado": "falta",
+  "notas": ""
+ },
+ "motivacao": {
+  "nome": "Carta de motivação",
+  "estado": "falta",
+  "notas": ""
+ },
+ "video": {
+  "nome": "Vídeo de motivação/CV",
+  "estado": "falta",
+  "notas": ""
+ },
+ "cv": {
+  "nome": "CV (Europass)",
+  "estado": "falta",
+  "notas": ""
+ },
+ "identificacao": {
+  "nome": "Passaporte/CC válido",
+  "estado": "falta",
+  "notas": ""
+ },
+ "residencia": {
+  "nome": "Comprovativo de residência",
+  "estado": "falta",
+  "notas": ""
+ },
+ "ucs": {
+  "nome": "Descrição das UCs (syllabi)",
+  "estado": "falta",
+  "notas": ""
+ },
+ "matricula": {
+  "nome": "Declaração de matrícula / conclusão prevista",
+  "estado": "falta",
+  "notas": ""
+ },
+ "taxa": {
+  "nome": "Taxa de candidatura",
+  "estado": "falta",
+  "notas": ""
+ }
+}

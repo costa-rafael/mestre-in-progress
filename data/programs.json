@@ -1,0 +1,4946 @@
+[
+ {
+  "id": "cybersure",
+  "name": "CYBERSURE – EMJM Cybersecurity and Assurance (sucessor do SECCLO)",
+  "type": "erasmus_mundus",
+  "universities": [
+   "NTNU (ano 1)",
+   "Aalto",
+   "DTU",
+   "Tartu",
+   "EURECOM",
+   "KTH",
+   "TU Graz"
+  ],
+  "countries": [
+   "NO",
+   "FI",
+   "DK",
+   "EE",
+   "FR",
+   "SE",
+   "AT"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": "2027-01-04",
+  "deadline_selffunded": "2027-01-04",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "Varia por universidade; valor não publicado (contactar o gabinete de admissões)",
+  "funding": "Mais de 50 bolsas anunciadas, completas e parciais (Erasmus Mundus: propinas, viagem e subsídio mensal)",
+  "requirements": {
+   "degree": "Licenciatura em CS, TI ou área relacionada (180 ECTS ou ≥3 anos a tempo inteiro)",
+   "gpa_min": "Sem mínimo; média alta favorecida",
+   "english": "IELTS Academic 6.5 (6.0 na escrita) ou equivalente; isenções para quem estudou em programa inglês",
+   "final_year_students_allowed": "Só UE/EEE: transcrições mais recentes até ao prazo e conclusão até 31/07/2027; candidatos de fora da UE/EEE têm de entregar os documentos finais do grau até ao prazo",
+   "other": ""
+  },
+  "documents": [
+   "Formulário online",
+   "Transcrições",
+   "Carta de motivação ≤500 palavras",
+   "Vídeo de motivação ≤1 min",
+   "CV",
+   "2 cartas de recomendação",
+   "Passaporte/CC",
+   "Comprovativo de residência",
+   "Certificado de inglês",
+   "Descrição das UCs"
+  ],
+  "url": "https://cybersure-master.eu/admission",
+  "notes": "Candidaturas até 04/01/2027 23:59 CET (sem candidaturas tardias). Teste de inglês com resultados a 18/01/2027; seleção a meados de março; aceitação até 31/05/2027. Propinas UE não indicadas. O resumo refere TOEFL 4,5 por componente, invulgar: confirmar com o gabinete de admissões.",
+  "confidence": "high",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "https://fsweb.no/soknadsweb/login.jsf?inst=ntnu",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://cybersure-master.eu/admission",
+    "quote": "https://cybersure-master.eu/admission",
+    "fields": [
+     "portal",
+     "requirements"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "url": "https://cybersure-master.eu/faq",
+    "quote": "https://cybersure-master.eu/faq",
+    "fields": [
+     "tuition_eu_selffunded"
+    ]
+   },
+   {
+    "date": "2026-12-26",
+    "url": "https://cybersure-master.eu/",
+    "quote": "https://cybersure-master.eu/",
+    "fields": [
+     "funding"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "cyberus",
+  "name": "CYBERUS – EMJM Cybersecurity",
+  "type": "erasmus_mundus",
+  "universities": [
+   "Univ. Bretagne Sud",
+   "TalTech",
+   "Univ. Luxembourg",
+   "ULB"
+  ],
+  "countries": [
+   "FR",
+   "EE",
+   "LU",
+   "BE"
+  ],
+  "field": "Cibersegurança + estágio internacional",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": "2027-03-31",
+  "deadline_selffunded": "2027-03-31",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "4500€/ano",
+  "funding": "5 bolsas do consórcio (por classificação); 15 vagas pagantes (20 vagas no total)",
+  "requirements": {
+   "degree": "180 ECTS, CS/Eng. Informática recomendado",
+   "gpa_min": "Carta top-10% recomendada",
+   "english": "IELTS 5.5/FCE (após entrevista)",
+   "final_year_students_allowed": "Sim, condicional",
+   "other": ""
+  },
+  "documents": [
+   "Formulário",
+   "CV Europass",
+   "ID",
+   "Diplomas+suplemento",
+   "Transcrições",
+   "Carta de motivação 6–10k caracteres",
+   "2–3 cartas (1 académica)"
+  ],
+  "url": "https://master-cyberus.eu/admission/schedule-and-selection-process",
+  "notes": "Campanha desde 01/12/2026. Entrevistas a partir de 02/05/2027; seleção a 18/05/2027; aceitação até 31/05/2027. Requisitos de média/inglês/ECTS e propinas UE não constam da página.",
+  "confidence": "medium",
+  "last_checked": "2026-12-23",
+  "first_seen": "2026-12-17",
+  "portal": "Service4Mobility (formulário acessível em master-cyberus.eu/admission/apply)",
+  "sources": [
+   {
+    "date": "2026-12-23",
+    "url": "https://master-cyberus.eu/admission/apply",
+    "quote": "https://master-cyberus.eu/admission/apply",
+    "fields": [
+     "portal"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "cybermacs",
+  "name": "CyberMACS – EMJM Applied Cybersecurity",
+  "type": "erasmus_mundus",
+  "universities": [
+   "Kadir Has (ano 1)",
+   "SRH Berlin",
+   "UKIM Skopje"
+  ],
+  "countries": [
+   "TR",
+   "DE",
+   "MK"
+  ],
+  "field": "Cibersegurança aplicada",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "5175€ total",
+  "funding": "A partir de 2027 deixam de existir as bolsas Erasmus Mundus de despesas de vida; programa previsto em regime de propinas, sem valores definidos",
+  "requirements": {
+   "degree": "Bacharelato CS/EE/SI/afins",
+   "gpa_min": "",
+   "english": "Comprovativo exigido",
+   "final_year_students_allowed": "",
+   "other": ""
+  },
+  "documents": [
+   "Carta de motivação",
+   "CV",
+   "Inglês",
+   "ID",
+   "2 cartas"
+  ],
+  "url": "https://cybermacs.eu/",
+  "notes": "Programa ainda não finalizado (requisitos, mobilidade e propinas em aberto). Sem datas de candidatura. Novidades previstas para a 3.ª semana de janeiro de 2027. Dupla titulação em negociação.",
+  "confidence": "low",
+  "last_checked": "2026-12-20",
+  "first_seen": "2026-12-17",
+  "portal": null,
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "imsiss",
+  "name": "IMSISS – EM Security, Intelligence and Strategic Studies",
+  "type": "erasmus_mundus",
+  "universities": [
+   "Glasgow",
+   "DCU",
+   "Charles Univ.",
+   "Trento",
+   "Belgrado"
+  ],
+  "countries": [
+   "UK",
+   "IE",
+   "CZ",
+   "IT",
+   "RS"
+  ],
+  "field": "Cyber policy / segurança internacional",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": "2027-01-07",
+  "deadline_selffunded": "2027-07-08",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "11 255€/ano",
+  "funding": "Bolsa Erasmus Mundus (até 07/01/2027 13:00 UK; resultados em abril): propinas, seguro e 1400€/mês; 50 bolsas regulares + até 20 para regiões-alvo no total de 4 edições, máx. 6 por nacionalidade (a página também refere 60 regulares). Autofinanciados UE até 08/07/2027",
+  "requirements": {
+   "degree": "Licenciatura de honras 2:1 (UK) ou equivalente; áreas de ciências políticas, RI, história, direito, sociologia, entre outras",
+   "gpa_min": "UK 2.1",
+   "english": "IELTS 6.5 até ao prazo da bolsa",
+   "final_year_students_allowed": "Sim, com oferta condicional até às notas finais. Para a bolsa é preciso ter oferta condicional ou incondicional de Glasgow; candidaturas em «holding for documents» no prazo da bolsa não são consideradas",
+   "other": "Eng./CS não elegíveis para via Trento"
+  },
+  "documents": [
+   "Formulário",
+   "CV Europass",
+   "2 referências",
+   "Transcrições",
+   "Inglês",
+   "Passaporte",
+   "Personal statement ≤600 palavras"
+  ],
+  "url": "https://www.securityintelligence-erasmusmundus.eu/apply/",
+  "notes": "Edição 2027/28 (início setembro 2027). Propinas UE não indicadas na página. Deposito 2000 libras.",
+  "confidence": "high",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "https://uogapply.mycampus.gla.ac.uk (MyCampus, Universidade de Glasgow)",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://www.securityintelligence-erasmusmundus.eu/apply/",
+    "quote": "https://www.securityintelligence-erasmusmundus.eu/apply/",
+    "fields": [
+     "portal"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://www.securityintelligence-erasmusmundus.eu/scholarships-fees-and-funding/other-funding-opportunities/",
+    "quote": "https://www.securityintelligence-erasmusmundus.eu/scholarships-fees-and-funding/other-funding-opportunities/",
+    "fields": [
+     "funding",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "emildai",
+  "name": "EMILDAI – Law, Data and AI",
+  "type": "erasmus_mundus",
+  "universities": [
+   "DCU",
+   "Avignon",
+   "Erasmus Rotterdam",
+   "León",
+   "Pisa",
+   "FGV"
+  ],
+  "countries": [
+   "IE",
+   "FR",
+   "NL",
+   "ES",
+   "IT",
+   "BR"
+  ],
+  "field": "Direito/dados/IA, via Computing; Track B Ciber (requer espanhol)",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": "2027-01-17",
+  "deadline_selffunded": "2027-05-28",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "10 424€/ano",
+  "funding": "Edição 2027-29: até 12 bolsas completas (propinas + 1400 €/mês durante 24 meses), 6 isenções totais e 4 isenções parciais de propinas. Candidaturas da 1.ª ronda são consideradas automaticamente.",
+  "requirements": {
+   "degree": "2.2 Honours em CS com ≥3 módulos de computação",
+   "gpa_min": "UK 2.2",
+   "english": "C1 CEFR (ex.: IELTS 6.5) ou grau anterior em inglês. O certificado tem de ter sido obtido nos 2 anos anteriores ao início do programa na DCU.",
+   "final_year_students_allowed": "Não: a FAQ diz que todos os requisitos têm de estar cumpridos à data da candidatura, pelo que não é possível concorrer ainda a terminar a licenciatura.",
+   "other": "Trilha A: francês C1; Trilha B: espanhol; Trilhas C/D só inglês. Direito via RPL: 30 ECTS de direito e 9 de economia"
+  },
+  "documents": [
+   "Diplomas+transcrições",
+   "Inglês",
+   "Personal statement 500–750",
+   "CV",
+   "2 referências"
+  ],
+  "url": "https://emildai.eu/admissions/how-to-apply/",
+  "notes": "1.ª ronda até 17/01/2027 (aberta desde 16/11/2026); 2.ª ronda self-funded de 21/03 a 28/05/2027, sujeita a vagas. Início 01/09/2027 na DCU. Depósito de 500 € também para bolsistas. Propinas UE não indicadas.",
+  "confidence": "medium",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "https://dcuie2.elluciancrmrecruit.com/Apply/Account/Login?ReturnUrl=%2fApply",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://emildai.eu/admissions/how-to-apply/",
+    "quote": "https://emildai.eu/admissions/how-to-apply/",
+    "fields": [
+     "portal"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://emildai.eu/admissions/faq/",
+    "quote": "https://emildai.eu/admissions/faq/ | https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+    "fields": [
+     "funding",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "28digital-cyber-security",
+  "name": "28DIGITAL (ex-EIT Digital) Master School – Cyber Security",
+  "type": "eu_joint_master",
+  "universities": [
+   "ELTE",
+   "Trento",
+   "Twente",
+   "Rennes",
+   "Turku",
+   "EURECOM",
+   "Babeș-Bolyai"
+  ],
+  "countries": [
+   "HU",
+   "IT",
+   "NL",
+   "FR",
+   "FI",
+   "RO"
+  ],
+  "field": "Cibersegurança + inovação (duplo grau)",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": "2027-01-31",
+  "deadline_selffunded": "2027-01-31",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "6000€/ano (+75€+250€)",
+  "funding": "28DIGITAL: isenções totais ou de metade por mérito (todas as nacionalidades); SPECTRO: só UE/EEE",
+  "requirements": {
+   "degree": "Licenciatura em ciências (CS, SI, matemática, eng. eletrotécnica), ou no último ano; experiência relevante pode contar",
+   "gpa_min": "",
+   "english": "IELTS Academic 6.5 (mín. 6.0 por secção; 6.5 em Speaking e Writing) ou TOEFL iBT, aceites por todas as universidades; outros testes variam por universidade. Comprovativo entregue com a candidatura",
+   "final_year_students_allowed": "Sim, admissão condicional: declaração da universidade com inscrição no último ano e data prevista de conclusão (antes do início do mestrado); diploma até à matrícula",
+   "other": ""
+  },
+  "documents": [
+   "CV",
+   "Carta de motivação",
+   "Transcrições",
+   "Inglês",
+   "Referências"
+  ],
+  "url": "https://masterschool.28digital.eu/cyber-security",
+  "notes": "Entrada 2027 em 3 períodos: P1 até 31/01/2027; P2 de 01/02 a 18/04/2027; P3 de 19/04 a 31/05/2027 (só UE ou quem não precisa de visto; sem Aalto, KTH e UTU como entrada, nem POLITO)",
+  "confidence": "medium",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "https://academy.eitdigital.eu",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://masterschool.28digital.eu/cyber-security",
+    "quote": "https://masterschool.28digital.eu/cyber-security",
+    "fields": [
+     "portal"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://masterschool.28digital.eu/admissions",
+    "quote": "https://masterschool.28digital.eu/admissions",
+    "fields": [
+     "notes",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "micac-arqus",
+  "name": "MICAC – International Cybersecurity and Cyberintelligence (Arqus)",
+  "type": "eu_joint_master",
+  "universities": [
+   "Padova",
+   "Vilnius",
+   "Granada",
+   "Minho"
+  ],
+  "countries": [
+   "IT",
+   "LT",
+   "ES",
+   "PT"
+  ],
+  "field": "Cibersegurança e ciberinteligência",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-04",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "4400€/ano UE (+ taxa de candidatura 30€)",
+  "funding": "Algumas bolsas + Erasmus+",
+  "requirements": {
+   "degree": "Licenciatura 180 ECTS + competência TI comprovada (curso TI, 2 anos de experiência TI ou equivalente); sem exigência de matemática",
+   "gpa_min": "",
+   "english": "B2 mínimo",
+   "final_year_students_allowed": "Sim: declaração assinada + diploma até ao prazo de matrícula; notas finais até 05/09",
+   "other": ""
+  },
+  "documents": [
+   "Diploma",
+   "Transcrições",
+   "Inglês B2",
+   "Carta de motivação",
+   "CV",
+   "Vídeo CV"
+  ],
+  "url": "https://arqus-alliance.eu/study-in-arqus/joint-masters-programmes/master-in-cybersecurity-cyberintelligence/",
+  "notes": "1.ª chamada 12/01/2027–04/03/2027 (preferência; única para a maioria dos não-UE); 2.ª chamada 05/04/2027–07/05/2027; início 24/09/2027. Nova plataforma de candidatura ainda em desenvolvimento; taxa 30€ UE / 100€ não-UE",
+  "confidence": "low",
+  "last_checked": "2026-12-23",
+  "first_seen": "2026-12-17",
+  "portal": "Nova plataforma de candidatura em desenvolvimento para o próximo ciclo; link ainda por publicar na página oficial",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://arqus-alliance.eu/?p=12721",
+    "quote": "https://arqus-alliance.eu/?p=12721",
+    "fields": [
+     "notes"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://arqus-alliance.eu/study-in-arqus/joint-masters-programmes/master-in-cybersecurity-cyberintelligence/cybersecurity-selection-and-admission/",
+    "quote": "https://arqus-alliance.eu/study-in-arqus/joint-masters-programmes/master-in-cybersecurity-cyberintelligence/cybersecurity-selection-and-admission/",
+    "fields": [
+     "portal"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "kth-cybersecurity",
+  "name": "KTH – MSc Cybersecurity",
+  "type": "tuition_free",
+  "universities": [
+   "KTH"
+  ],
+  "countries": [
+   "SE"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0€ (UE)",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "180 ECTS CS/redes/SE/afins",
+   "gpa_min": "Escala de mérito",
+   "english": "English 6 / IELTS 6.5",
+   "final_year_students_allowed": "Sim",
+   "other": "≥5 ECTS cada: cálculo, álgebra linear, estatística, discreta, programação, algoritmos. 10% de admissão"
+  },
+  "documents": [
+   "Transcrições",
+   "Inglês (até 01/02)",
+   "Passaporte",
+   "CV",
+   "Summary sheet KTH",
+   "Carta de motivação ≤500",
+   "2 cartas"
+  ],
+  "url": "https://www.kth.se/en/studies/master/cybersecurity",
+  "notes": "Página: candidaturas abertas para início em agosto de 2027, com limite a 15/01 (ano não explícito). Requisitos, propinas UE/EEA e bolsas em páginas separadas.",
+  "confidence": "high",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "universityadmissions.se",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://www.kth.se/en/studies/master/cybersecurity",
+    "quote": "https://www.kth.se/en/studies/master/cybersecurity",
+    "fields": [
+     "deadline_is_confirmed_2027"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "liu-cybersecurity",
+  "name": "Linköping – MSc Cybersecurity",
+  "type": "tuition_free",
+  "universities": [
+   "Linköping"
+  ],
+  "countries": [
+   "SE"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 SEK (taxa de 332 000 SEK só para não-UE/EEE/CH)",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "CS/TI ou ≥60 ECTS de computação",
+   "gpa_min": "Ranking por notas",
+   "english": "English 6 (nível sueco)",
+   "final_year_students_allowed": "Sim ('Final year certificate')",
+   "other": "Licenciatura CS/TI/eng. software/computadores (ou 60 ECTS de programação, estruturas de dados, BD, eng. software, hardware, redes) + ≥22 ECTS de matemática (discreta, álgebra linear, cálculo)"
+  },
+  "documents": [
+   "Diploma/certificado de finalista",
+   "Transcrições",
+   "Inglês",
+   "Passaporte"
+  ],
+  "url": "https://liu.se/en/education/program/6mcys",
+  "notes": "Código LIU-91140. Sem carta de motivação.",
+  "confidence": "high",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "universityadmissions.se",
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "aalto-cs-secure-systems",
+  "name": "Aalto – MSc CS, Secure Systems",
+  "type": "tuition_free",
+  "universities": [
+   "Aalto"
+  ],
+  "countries": [
+   "FI"
+  ],
+  "field": "Sistemas seguros",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-05",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 € para cidadãos UE/EEA/Suíça (não-UE: 17 000 €/ano)",
+  "funding": "Poucas isenções de propina para os candidatos mais bem classificados (não-UE)",
+  "requirements": {
+   "degree": "Licenciatura relevante em CS, engenharia de software, comunicações ou eletrotécnica; afins com cadeiras relevantes",
+   "gpa_min": "Referências de GPA por país",
+   "english": "IELTS Academic 6.5 (escrita 6.0); TOEFL iBT 4.5 (4.0 em cada secção; testes desde 21/01/2026); PTE Academic 68 (escrita 61); Cambridge C1 Advanced A-C. Resultados até 12/01/2027. Isenção com grau em inglês feito na UE/EEE (condições na página)",
+   "final_year_students_allowed": "Sim, com admissão condicional: grau concluído até 31/07/2027 e cópia certificada do diploma até 17/08/2027. Só contam estudos com certificado de notas enviado até 12/01/2027",
+   "other": ""
+  },
+  "documents": [
+   "Transcrições",
+   "Carta de motivação",
+   "CV",
+   "Declaração de uso de IA",
+   "Carta de recomendação"
+  ],
+  "url": "https://www.aalto.fi/en/study-options/computer-science-master-of-science-technology",
+  "notes": "Período de candidatura 07/12/2026 a 05/01/2027. Não confirma se as candidaturas estão abertas hoje. Sem média mínima publicada; nível de inglês não indicado.",
+  "confidence": "high",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "studyinfo.fi",
+  "sources": [
+   {
+    "date": "2026-12-23",
+    "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+    "quote": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes | https://www.aalto.fi/en/admission-services/language-requirements-in-masters-admissions",
+    "fields": [
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "tampere-information-security",
+  "name": "Tampere – MSc Information Security",
+  "type": "tuition_free",
+  "universities": [
+   "Tampere"
+  ],
+  "countries": [
+   "FI"
+  ],
+  "field": "Segurança da informação",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-07",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "Sem propinas para UE/EEE/Suíça: só pagam cidadãos de fora destes países (12 000 €/ano)",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "Bacharelato relevante",
+   "gpa_min": "Alguns exigem mínimo",
+   "english": "IELTS Academic 6.5 (mín. 6.0 por secção); TOEFL iBT 92 (mín. 20) ou 4.5 (mín. 4); PTE Academic 68 (mín. 61). Resultado válido pelo menos até 07/01/2027",
+   "final_year_students_allowed": "Sim",
+   "other": ""
+  },
+  "documents": [
+   "Studyinfo",
+   "Transcrições",
+   "Inglês",
+   "Motivação"
+  ],
+  "url": "https://www.tuni.fi/en/study-with-us/information-security-information-technology",
+  "notes": "Janela 14/12/2026 a 07/01/2027 (23:59 UTC+2); edição não explicitada na página. Requisitos remetem para Studyinfo.",
+  "confidence": "high",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "studyinfo.fi",
+  "sources": [
+   {
+    "date": "2026-12-23",
+    "url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+    "quote": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees | https://www.tuni.fi/en/study-with-us/how-to-apply/applying-to-tampere-university-masters-programmes/language-requirements",
+    "fields": [
+     "requirements",
+     "tuition_eu_selffunded"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "taltech-cybersecurity",
+  "name": "TalTech – MSc Cybersecurity",
+  "type": "tuition_free",
+  "universities": [
+   "TalTech"
+  ],
+  "countries": [
+   "EE"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-06-01",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 € para cidadãos UE/EEA (não-UE: 7 000 €/ano)",
+  "funding": "Remete para página de bolsas, sem valores nem prazos",
+  "requirements": {
+   "degree": "Licenciatura ou equivalente em TI/TIC (outra área com ≥1 ano de experiência em TI)",
+   "gpa_min": "≥60% da média máxima (CGPA)",
+   "english": "IELTS Academic 6.0 (mín. 6.0 em cada componente), TOEFL iBT 75 (escala antiga) ou 4.0 (nova), Cambridge 165, PTE Academic 65; comprovativo até ao prazo de candidatura",
+   "final_year_students_allowed": "Sim: candidatura com resultados provisórios e declaração da instituição com data prevista de conclusão; candidatos UE devem concluir o grau até 1 de agosto",
+   "other": "GRE dispensado para licenciados de país UE/EFTA/OCDE; carta de motivação e entrevista online"
+  },
+  "documents": [
+   "DreamApply",
+   "CV",
+   "Carta de motivação (sem IA)",
+   "Transcrições",
+   "Inglês"
+  ],
+  "url": "https://www.taltech.ee/en/cyber-msc",
+  "notes": "'Apply from February 1st' sem ano. Sem datas de prazo confirmadas para 2027/28.",
+  "confidence": "high",
+  "last_checked": "2026-12-23",
+  "first_seen": "2026-12-17",
+  "portal": "DreamApply (estonia.dreamapply.com)",
+  "sources": [
+   {
+    "date": "2026-12-23",
+    "url": "https://taltech.ee/en/apply",
+    "quote": "https://taltech.ee/en/apply | https://www.taltech.ee/en/cyber-msc",
+    "fields": [
+     "portal",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ntnu-information-security",
+  "name": "NTNU – MSc Information Security (Gjøvik)",
+  "type": "tuition_free",
+  "universities": [
+   "NTNU"
+  ],
+  "countries": [
+   "NO"
+  ],
+  "field": "Segurança da informação",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-01",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0€ (taxa semestral)",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "Licenciatura em CS/SE/SI/TI/eng. informática com ≥80 ECTS de computação (mat/estat, programação, algoritmos, BD, SO, redes/sist. distribuídos, eng. software)",
+   "gpa_min": "Média ≥ C (muito competitivo)",
+   "english": "IELTS/TOEFL/Pearson com < 2 anos à data do prazo",
+   "final_year_students_allowed": "Sim: até 1/03, carregar o certificado de notas e uma carta da universidade com a data prevista de conclusão. O diploma tem de ser entregue até 1/08.",
+   "other": "≥80 ECTS computação"
+  },
+  "documents": [
+   "Passaporte",
+   "Diplomas",
+   "Transcrições",
+   "Inglês",
+   "CV"
+  ],
+  "url": "https://www.ntnu.edu/studies/mis/admission",
+  "notes": "UE/EEE sem licenciatura nórdica: candidatura internacional em Søknadsweb de 1/02 a 1/03 (documentos até ao mesmo prazo). Resultados ~fim de abril. Página sem ano. | Anterior: 01/03 é a regra atual; ciclo 2027 por publicar.",
+  "confidence": "medium",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "https://www.ntnu.edu/studies/mis/admission (Søknadsweb da NTNU; candidatos UE/EEE: 1 fev.–1 mar.)",
+  "sources": [
+   {
+    "date": "2026-12-22",
+    "url": "https://www.ntnu.edu/studies/mis/admission",
+    "quote": "https://www.ntnu.edu/studies/mis/admission",
+    "fields": [
+     "portal",
+     "requirements"
+    ]
+   },
+   {
+    "date": "2026-12-26",
+    "url": "https://www.ntnu.edu/studies/imp/how_to_apply",
+    "quote": "https://www.ntnu.edu/studies/imp/how_to_apply",
+    "fields": [
+     "deadline_is_confirmed_2027"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "aau-cyber-security",
+  "name": "Aalborg – MSc Cyber Security (Copenhaga)",
+  "type": "tuition_free",
+  "universities": [
+   "Aalborg"
+  ],
+  "countries": [
+   "DK"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-01",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "0€ (UE)",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "Bacharelato técnico/engenharia",
+   "gpa_min": "",
+   "english": "English B",
+   "final_year_students_allowed": "",
+   "other": ""
+  },
+  "documents": [
+   "Candidatura online",
+   "Transcrições",
+   "Inglês"
+  ],
+  "url": "https://en.aau.dk/education/master/cyber-security",
+  "notes": "Candidatos UE/DK: portal abre 'início de dezembro', prazo 1/03 23:59 CET, resposta 10/06, aceitação até 15/06 (página sem ano). A partir de 2028 espera-se versão de 2 anos e versão de 3 anos para profissionais. | Anterior: Prazo 01/03 estimado.",
+  "confidence": "medium",
+  "last_checked": "2026-12-21",
+  "first_seen": "2026-12-17",
+  "portal": "DANS (dans.stads.dk)",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://en.aau.dk/education/master/cyber-security",
+    "quote": "https://en.aau.dk/education/master/cyber-security",
+    "fields": [
+     "portal"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "saarland-cybersecurity",
+  "name": "Saarland/CISPA – MSc Cybersecurity",
+  "type": "tuition_free",
+  "universities": [
+   "Saarland"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-05-15",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Sem propinas; taxa semestral de 412,30 € (valor do semestre de verão de 2027)",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "CS/afins",
+   "gpa_min": "",
+   "english": "C1 (carta MOI não aceite)",
+   "final_year_students_allowed": "",
+   "other": "Base teórica forte"
+  },
+  "documents": [
+   "Transcrições",
+   "Comprovativos de interesse",
+   "2 referências académicas",
+   "Inglês"
+  ],
+  "url": "https://www.uni-saarland.de/en/study/programmes/master/cybersecurity.html",
+  "notes": "Prazo tardio 15/05 (estimado).",
+  "confidence": "medium",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": null,
+  "sources": [
+   {
+    "date": "2026-12-26",
+    "url": "https://www.uni-saarland.de/en/study/organisation/fees/semester-fee.html",
+    "quote": "https://www.uni-saarland.de/en/study/organisation/fees/semester-fee.html",
+    "fields": [
+     "tuition_eu_selffunded"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "tu-darmstadt-it-security",
+  "name": "TU Darmstadt – MSc IT Security",
+  "type": "tuition_free",
+  "universities": [
+   "TU Darmstadt"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "field": "Segurança TI",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-07-15",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "~320€/semestre",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "≥60 ECTS equivalentes a Informatik",
+   "gpa_min": "",
+   "english": "C1",
+   "final_year_students_allowed": "Provável",
+   "other": "Exame de entrada se houver dúvidas"
+  },
+  "documents": [
+   "Candidatura",
+   "Checklist de elegibilidade",
+   "Inglês C1"
+  ],
+  "url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/studiengang_341504.en.jsp",
+  "notes": "Janela 01/06–15/07 (estimada).",
+  "confidence": "medium",
+  "last_checked": "2026-12-24",
+  "first_seen": "2026-12-17",
+  "portal": "TUCaN (portal de candidatura online da TU Darmstadt)",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.informatik.tu-darmstadt.de/studium_fb20/vor_dem_studium/bewerbung_1/bewerbung_2.en.jsp",
+    "quote": "https://www.informatik.tu-darmstadt.de/studium_fb20/vor_dem_studium/bewerbung_1/bewerbung_2.en.jsp",
+    "fields": [
+     "portal"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "uni-bonn-cyber-security",
+  "name": "Bonn – MSc Cyber Security",
+  "type": "tuition_free",
+  "universities": [
+   "Bonn"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-07-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "Contribuição semestral",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "Grau relevante com módulos de Segurança TI, Fundamentos Matemáticos, Algoritmos e Complexidade, Programação, Tecnologia de Software e Sistemas de Informação, e trabalho científico/tese",
+   "gpa_min": "",
+   "english": "C1 (QECR)",
+   "final_year_students_allowed": "Sim: o serviço de exames tem de certificar que falta no máximo meio ano de estudo a tempo inteiro (tese incluída), concluível antes do início do semestre; prova final até 4 meses após o início",
+   "other": "Processo de seleção especial (admissão restrita)"
+  },
+  "documents": [],
+  "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-cyber-security",
+  "notes": "Inverno 2027/28: 1.º período de 01/04 a 01/05/2027 (todos); 2.º período de 15/06 a 15/07/2027 (só EEE)",
+  "confidence": "medium",
+  "last_checked": "2026-12-23",
+  "first_seen": "2026-12-17",
+  "portal": "https://application.uni-bonn.de",
+  "sources": [
+   {
+    "date": "2026-12-23",
+    "url": "https://www.informatik.uni-bonn.de/en/studies/examination-office/deadlines-at-a-glance",
+    "quote": "https://www.informatik.uni-bonn.de/en/studies/examination-office/deadlines-at-a-glance | https://www.informatik.uni-bonn.de/en/studies/master-programs/master-program-application",
+    "fields": [
+     "notes",
+     "portal",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "tu-graz-cs-information-security",
+  "name": "TU Graz – MSc CS, Information Security",
+  "type": "tuition_free",
+  "universities": [
+   "TU Graz"
+  ],
+  "countries": [
+   "AT"
+  ],
+  "field": "Segurança da informação",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2026-12-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0€",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "",
+   "gpa_min": "",
+   "english": "",
+   "final_year_students_allowed": "",
+   "other": ""
+  },
+  "documents": [],
+  "url": "https://www.tugraz.at/studium/studieren-an-der-tu-graz/studieninteressierte/anmeldung-und-zulassung/aufnahmeverfahren/masterstudium-computer-science",
+  "notes": "FECHOU a 15/12/2026. Só para 2028.",
+  "confidence": "high",
+  "last_checked": "2026-12-19",
+  "first_seen": "2026-12-17",
+  "portal": null,
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "radboud-cyber-security",
+  "name": "Radboud – MSc Computing Science, Cyber Security",
+  "type": "low_tuition",
+  "universities": [
+   "Radboud"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": "2027-01-31",
+  "deadline_selffunded": "2027-07-01",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "2771€/ano (propina legal 2027-2028)",
+  "funding": "Bolsas Radboud até 31/01/2027 (cartas de referência necessárias)",
+  "requirements": {
+   "degree": "Licenciatura em Computing Science ou área relacionada (≥12 ECTS matemática, ≥12 programação, ≥12 outras CC; tese ≥10 ECTS)",
+   "gpa_min": "",
+   "english": "IELTS Academic 6.5 (escrita 6.5, restantes 6.0; não aceita IELTS Online); TOEFL iBT 90 (mín. 22) ou 4.5 (mín. 4.5, audição 5); C1 Advanced 176 (mín. 169, escrita 176); PTE 61 (mín. 56, escrita 61). Isenção só com licenciatura em certos países anglófonos",
+   "final_year_students_allowed": true,
+   "other": "Taxa de candidatura 100 € para formação internacional; cartas de referência para bolsas"
+  },
+  "documents": [
+   "ID",
+   "Transcrições",
+   "Descrição das UCs",
+   "Carta de motivação",
+   "CV",
+   "Inglês",
+   "Taxa 100€"
+  ],
+  "url": "https://www.ru.nl/en/education/masters/cyber-security/admission-and-application",
+  "notes": "Prazo UE/EEE: 01/07/2027 (até 01/05/2027 para ter apoio no alojamento). O prazo de 01/04/2027 e o prazo com bolsa de 31/01/2027 só aparecem para candidatos não-UE/EEE.",
+  "confidence": "high",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "Studielink + OSIRIS Application (documentos para formação não neerlandesa; taxa de 100€)",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://www.ru.nl/en/education/masters/cyber-security/admission-and-application",
+    "quote": "https://www.ru.nl/en/education/masters/cyber-security/admission-and-application",
+    "fields": [
+     "notes",
+     "portal"
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "url": "https://www.ru.nl/en/education/masters/cyber-security/admission-and-application",
+    "quote": "https://www.ru.nl/en/education/masters/cyber-security/admission-and-application | https://www.ru.nl/en/education/masters/cyber-security/tuition",
+    "fields": [
+     "notes",
+     "tuition_eu_selffunded"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://www.ru.nl/en/education/application-and-admission/language-requirements/english-language-requirements-for-pre-masters/minimum-test-scores",
+    "quote": "https://www.ru.nl/en/education/application-and-admission/language-requirements/english-language-requirements-for-pre-masters/minimum-test-scores | https://www.ru.nl/en/education/masters/cyber-security/admission-and-application",
+    "fields": [
+     "deadline_selffunded",
+     "notes",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "vu-computer-security",
+  "name": "VU/UvA – MSc Computer Security",
+  "type": "low_tuition",
+  "universities": [
+   "VU Amsterdam",
+   "UvA"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "field": "Segurança de sistemas",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-06-01",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "~2700€/ano",
+  "funding": "Empréstimo NL. Bolsas VU: prazo recomendado de candidatura para bolseiros era 01/12/2026 (passou); prazo final da maioria das bolsas '1 de fevereiro' (sem ano). LTA só não-UE.",
+  "requirements": {
+   "degree": "Equivalente a bachelor WO (180 ECTS) com base em CS e conhecimento avançado de sistemas (boas notas em sistemas/projetos de programação de sistemas) + prova de escrita académica",
+   "gpa_min": "",
+   "english": "Exigido (limiares não verificados)",
+   "final_year_students_allowed": "",
+   "other": "Taxa de candidatura 100€; sem GRE"
+  },
+  "documents": [
+   "Ficheiro de candidatura",
+   "Inglês"
+  ],
+  "url": "https://vu.nl/en/education/master/computer-security/admissions",
+  "notes": "Candidaturas set/2027 abertas desde out/2026. Prazo UE/EEE 01/06/2027 (recomendado até 01/04/2027 para alojamento). Matrícula/pagamento até 31/08/2027. | Anterior: Prazo UE por confirmar.",
+  "confidence": "medium",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "Studielink, seguido do VU dashboard (taxa de candidatura de 100 €)",
+  "sources": [
+   {
+    "date": "2026-12-26",
+    "url": "https://vu.nl/en/education/more-about/apply-masters-programme",
+    "quote": "https://vu.nl/en/education/more-about/apply-masters-programme",
+    "fields": [
+     "portal"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "twente-cs-cyber-security",
+  "name": "Twente – MSc CS, Cyber Security",
+  "type": "low_tuition",
+  "universities": [
+   "Twente"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-07-01",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "2771€/ano (estatutária UE/EEE 2027/28)",
+  "funding": "Possível duplo grau EIT",
+  "requirements": {
+   "degree": "Bacharelato CS",
+   "gpa_min": "",
+   "english": "Set. 2027: IELTS Academic 6.5 (mín. 6.0/secção); TOEFL iBT 100 (25/secção) ou, desde jan. 2026, 5 (mín. 5; oral 4.5); Cambridge C1/C2 176 (169/secção); PTE 63 (59/secção); LANGUAGECERT Academic 70. Em geral, com menos de 2 anos. Sem admissão condicional por inglês.",
+   "final_year_students_allowed": "Sim",
+   "other": "Diplomas não neerlandeses: verificação online de elegibilidade; candidatura via Studielink + Osiris"
+  },
+  "documents": [],
+  "url": "https://www.utwente.nl/en/education/master/programmes/computer-science/specialisation/cyber-security/",
+  "notes": "EEE não-NL: candidatura desde 1/10; completa no Osiris até 1/07; documentos finais até 1/09 (página sem ano). Prazo de bolsas UTS não publicado. | Anterior: Prazo UE provável 01/07 (por confirmar).",
+  "confidence": "low",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "Studielink",
+  "sources": [
+   {
+    "date": "2026-12-22",
+    "url": "https://www.utwente.nl/en/education/master/programmes/computer-science/admission/admission-international",
+    "quote": "https://www.utwente.nl/en/education/master/programmes/computer-science/admission/admission-international",
+    "fields": [
+     "portal",
+     "requirements"
+    ]
+   },
+   {
+    "date": "2026-12-26",
+    "url": "https://www.utwente.nl/en/education/master/programmes/computer-science/admission/admission-international/",
+    "quote": "https://www.utwente.nl/en/education/master/programmes/computer-science/admission/admission-international/ | https://www.utwente.nl/en/education/master/programmes/computer-science/masters-structure/factsheet/",
+    "fields": [
+     "deadline_is_confirmed_2027",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "tue-cybersecurity",
+  "name": "TU/e – MSc Cybersecurity",
+  "type": "low_tuition",
+  "universities": [
+   "TU Eindhoven"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": "2027-01-01",
+  "deadline_selffunded": "2027-05-01",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "2 771 €/ano em 2027/28 (propina estatutária UE/EEE)",
+  "funding": "TU/e Scholarship for Excellence (Microchip Innovation): 7500€/ano durante 2 anos; cerca de 20 bolsas para EEE. Candidatura completa ao mestrado até 1/01/2027 23:59 CET. A faixa Cybersecurity é elegível. Exige média ≥7,5/10 e não ter ensino superior concluído nos Países Baixos.",
+  "requirements": {
+   "degree": "Track do MSc Computer Science and Engineering (requisitos não publicados na página do track)",
+   "gpa_min": "15/20 para candidatos com grau de Portugal; tem de estar cumprido à data da candidatura",
+   "english": "IELTS Academic 6,5 (mín. 6,0 por secção); TOEFL iBT 90 (mín. 21 por secção) ou, desde 21/01/2026, 4,5 (mín. 4,5 por secção); Cambridge C1 176 ou C2 180 (mín. 169 por secção). Validade máxima de 2 anos",
+   "final_year_students_allowed": "Sim; quem ainda não terminou envia o registo de notas mais recente e entrega o diploma após a conclusão",
+   "other": "Possível documento adicional para formação não neerlandesa (não verificado); candidatura via Studielink"
+  },
+  "documents": [],
+  "url": "https://www.tue.nl/en/education/graduate-school/master-computer-science-and-engineering/masters-track-cybersecurity",
+  "notes": "Track do MSc CSE (2 anos, 120 ECTS, inglês). Prazo geral 1/05 23:59 CET; admissão rolling (~6 semanas). Páginas sem ano. | Anterior: Página oficial não verificada.",
+  "confidence": "low",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "Studielink, seguido do formulário da TU/e no OSIRIS",
+  "sources": [
+   {
+    "date": "2026-12-22",
+    "url": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/tue-scholarship-for-excellence-shaping-the-future-of-microchip-innovation",
+    "quote": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/tue-scholarship-for-excellence-shaping-the-future-of-microchip-innovation",
+    "fields": [
+     "deadline_is_confirmed_2027",
+     "funding"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/documents-for-admission",
+    "quote": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/documents-for-admission | https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/language-proficiency-requirements | https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/master-program/program/computer-science-and-engineering/country/portugal | https://www.tue.n",
+    "fields": [
+     "portal",
+     "requirements",
+     "tuition_eu_selffunded"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "rennes-cybersecurity",
+  "name": "Rennes – Master Cybersecurity (CyberSchool)",
+  "type": "low_tuition",
+  "universities": [
+   "Univ. Rennes"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "field": "Cibersegurança",
+  "language": "Francês/Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "~260€/ano + CVEC",
+  "funding": "Bolsas CyberSchool",
+  "requirements": {
+   "degree": "CS/EE",
+   "gpa_min": "",
+   "english": "B2 recomendado em inglês e francês (ensino maioritariamente em francês); certificado não obrigatório",
+   "final_year_students_allowed": "Provável",
+   "other": ""
+  },
+  "documents": [
+   "CV",
+   "Carta",
+   "Diploma"
+  ],
+  "url": "https://cyberschool.univ-rennes.fr/en/admissions/admission-masters-computer-science-cybersecurity-track/",
+  "notes": "Mon Master ~mar–abr 2027. Maioritariamente em francês.",
+  "confidence": "medium",
+  "last_checked": "2026-12-23",
+  "first_seen": "2026-12-17",
+  "portal": "Mon Master (M1); plataforma Candidatures da Univ. Rennes (entrada direta no M2)",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://cyberschool.univ-rennes.fr/en/admissions/admission-masters-computer-science-cybersecurity-track/",
+    "quote": "https://cyberschool.univ-rennes.fr/en/admissions/admission-masters-computer-science-cybersecurity-track/",
+    "fields": [
+     "portal"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://cyberschool.univ-rennes.fr/en/admissions/admission-masters-computer-science-cybersecurity-track/",
+    "quote": "https://cyberschool.univ-rennes.fr/en/admissions/admission-masters-computer-science-cybersecurity-track/",
+    "fields": [
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "sapienza-cybersecurity",
+  "name": "Sapienza – MSc Cybersecurity",
+  "type": "low_tuition",
+  "universities": [
+   "Sapienza"
+  ],
+  "countries": [
+   "IT"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-07-30",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "Por rendimento (≤2900€)",
+  "funding": "Bolsas regionais DiSCo",
+  "requirements": {
+   "degree": "Licenciatura em Ciência/Engenharia Informática, Matemática, Física, Estatística, Eng. de Telecomunicações ou área afim",
+   "gpa_min": "75/100",
+   "english": "B2 (ex.: IELTS 5.5, TOEFL iBT 4.0, Cambridge B2 First, Trinity ISE II); dispensa para nativos ou grau lecionado em inglês em instituição acreditada na UE/EEE",
+   "final_year_students_allowed": "Sim, com data limite",
+   "other": ""
+  },
+  "documents": [
+   "Verificação de requisitos",
+   "Transcrições",
+   "B2"
+  ],
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33516",
+  "notes": "30/07/2027 é o prazo da pré-seleção MoveIN (aberta desde 15/12/2026; 30 € por candidatura, máx. 2) para UE/sem visto. É ainda preciso seguir o edital do curso para a matrícula; os editais 2027/28 não saem antes do fim de junho.",
+  "confidence": "medium",
+  "last_checked": "2026-12-24",
+  "first_seen": "2026-12-17",
+  "portal": "https://sapienza.gomovein.com",
+  "sources": [
+   {
+    "date": "2026-12-23",
+    "url": "https://www.uniroma1.it/en/en/admissions",
+    "quote": "https://www.uniroma1.it/en/en/admissions | https://www.uniroma1.it/sites/default/files/field_file_allegati/admission_requirements_movein_2027-2028_0.pdf",
+    "fields": [
+     "applications_open",
+     "deadline_is_confirmed_2027",
+     "deadline_selffunded",
+     "notes",
+     "portal",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "polito-cybersecurity-engineering",
+  "name": "Politecnico di Torino – Cybersecurity Engineering",
+  "type": "low_tuition",
+  "universities": [
+   "PoliTo"
+  ],
+  "countries": [
+   "IT"
+  ],
+  "field": "Engenharia de cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-31",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "~2600€/ano",
+  "funding": "EDISU + mérito",
+  "requirements": {
+   "degree": "1.º ciclo EQF 6 equivalente à Laurea + requisitos curriculares da tabela 'Requirements per program a.y. 27/28'",
+   "gpa_min": "",
+   "english": "B2 ou superior",
+   "final_year_students_allowed": "Sim: candidatura com certificado de conclusão prevista ou transcrição atualizada; admissão condicional, com diploma e transcrição finais até 04/10/2027",
+   "other": "Taxa 50€; diploma final até 04/10/2027"
+  },
+  "documents": [
+   "Passaporte/CC",
+   "CV",
+   "Diploma ou declaração de conclusão prevista",
+   "Transcript (notas)",
+   "Certificado de língua",
+   "Programas das UCs (syllabi)"
+  ],
+  "url": "https://www.polito.it/en/education/master-s-degree-programmes/cybersecurity-engineering",
+  "notes": "Habilitação não italiana, 2027/28: 1.ª chamada de 18/12/2026 a 28/01/2027 (14:00, hora italiana); 2.ª de 01/03 a 31/03/2027 (14:00). Só é possível concorrer a uma chamada por ano letivo",
+  "confidence": "low",
+  "last_checked": "2026-12-23",
+  "first_seen": "2026-12-17",
+  "portal": "Apply@PoliTO",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification",
+    "quote": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification",
+    "fields": [
+     "applications_open",
+     "notes",
+     "portal"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification",
+    "quote": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification",
+    "fields": [
+     "notes",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "unilu-cybersecurity-cyber-defence",
+  "name": "Univ. Luxembourg – Cybersecurity and Cyber Defence",
+  "type": "low_tuition",
+  "universities": [
+   "Uni.lu"
+  ],
+  "countries": [
+   "LU"
+  ],
+  "field": "Cibersegurança/ciberdefesa",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-07-30",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "400 EUR/semestre (confirmar se aplicável a UE)",
+  "funding": "Bolsa Guillaume Dupaix International (candidatos ao mestre elegíveis)",
+  "requirements": {
+   "degree": "",
+   "gpa_min": "",
+   "english": "B2",
+   "final_year_students_allowed": "",
+   "other": ""
+  },
+  "documents": [
+   "Candidatura",
+   "Taxa 100€"
+  ],
+  "url": "https://www.uni.lu/fstm-en/study-programs/master-in-cybersecurity-and-cyber-defence/",
+  "notes": "Esperado: abre ~01/02/2027, prazo UE fim de julho. Prazo para UE ainda por comunicar.",
+  "confidence": "low",
+  "last_checked": "2026-12-20",
+  "first_seen": "2026-12-17",
+  "portal": null,
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "iscte-ciberseguranca-resiliencia",
+  "name": "Iscte – Mestrado em Cibersegurança e Resiliência",
+  "type": "portugal",
+  "universities": [
+   "Iscte (Sintra)"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "field": "Cibersegurança/resiliência",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-13",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "UE: 1.º ano 3 500 €, 2.º ano 1 500 €; fora da UE: 7 000 € / 3 000 €. Taxa de candidatura 70 €; reserva de lugar 500 € (UE)",
+  "funding": "Bolsa DGES",
+  "requirements": {
+   "degree": "Preferencialmente licenciatura em Eng. Informática, CC, Tecnologias Digitais, SI ou afins; outras áreas após análise de CV e motivação",
+   "gpa_min": "Ranking por nota, CV e hora de submissão",
+   "english": "",
+   "final_year_students_allowed": "Sim; os finalistas de licenciatura têm até ao final de setembro para concluir o curso",
+   "other": "Recomendado: redes e SO, inglês técnico. Taxa de candidatura 70€ por fase"
+  },
+  "documents": [
+   "CV",
+   "Certificado/declaração de finalista",
+   "ID",
+   "Taxa ~70€"
+  ],
+  "url": "https://www.iscte-iul.pt/degree/code/0487/master-degree-in-cybersecurity-and-resiliency",
+  "notes": "Fases: 1.ª 14/12/2026–13/01/2027; 2.ª 14/01–24/02/2027; 3.ª 25/02–05/04/2027 (só abre se houver vagas)",
+  "confidence": "medium",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-17",
+  "portal": "Fénix+ (Iscte): https://fenix-mais.iscte-iul.pt",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://www.iscte-iul.pt/degree/code/0487/master-degree-in-cybersecurity-and-resiliency",
+    "quote": "https://www.iscte-iul.pt/degree/code/0487/master-degree-in-cybersecurity-and-resiliency",
+    "fields": [
+     "notes",
+     "tuition_eu_selffunded"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://www.iscte-iul.pt/cursos/candidaturas",
+    "quote": "https://www.iscte-iul.pt/cursos/candidaturas",
+    "fields": [
+     "portal",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "fcul-seguranca-informatica",
+  "name": "FCUL – Mestrado em Segurança Informática",
+  "type": "portugal",
+  "universities": [
+   "Ciências ULisboa"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "field": "Segurança informática",
+  "language": "Inglês (pode ser português se todos os alunos dominarem a língua)",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-04-10",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "1 200 EUR (nacionais) / 3 500 EUR (internacionais); UE não indicado",
+  "funding": "DGES + bolsas de investigação LASIGE",
+  "requirements": {
+   "degree": "Licenciatura em Informática, TI ou afim (graus de Bolonha aceites)",
+   "gpa_min": "Pontuação ≥2.5/5",
+   "english": "",
+   "final_year_students_allowed": "Provável",
+   "other": "Seriação: nota do grau 30%, CV 40%, experiência profissional 30%; entrevista opcional"
+  },
+  "documents": [
+   "Formulário",
+   "Certidão",
+   "CV com comprovativos",
+   "Carta de motivação",
+   "Cartas de recomendação"
+  ],
+  "url": "https://ciencias.ulisboa.pt/en/educational-offer/information-security",
+  "notes": "Prazos 2027/28 ainda não publicados (\"Coming soon\"); vagas provisórias 2027/28: 23 nacionais, 1 internacional",
+  "confidence": "high",
+  "last_checked": "2026-12-21",
+  "first_seen": "2026-12-17",
+  "portal": null,
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://ciencias.ulisboa.pt/en/educational-offer/information-security",
+    "quote": "https://ciencias.ulisboa.pt/en/educational-offer/information-security",
+    "fields": [
+     "language",
+     "notes"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ist-seguranca-informacao-direito",
+  "name": "IST/FDUL – Segurança da Informação e Direito no Ciberespaço",
+  "type": "portugal",
+  "universities": [
+   "IST",
+   "FDUL",
+   "Escola Naval"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "field": "Segurança + direito/GRC",
+  "language": "Português",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-20",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "825–2500€/ano",
+  "funding": "DGES",
+  "requirements": {
+   "degree": "1.º ciclo C&T e outros",
+   "gpa_min": "Cmin específico",
+   "english": "",
+   "final_year_students_allowed": "Sim, com ≥138 ECTS",
+   "other": ""
+  },
+  "documents": [
+   "CV",
+   "Transcrições",
+   "Declaração",
+   "ID",
+   "Taxa 50€"
+  ],
+  "url": "https://tecnico.ulisboa.pt/en/education/courses/masters-programmes/information-security-and-cyberspace-law/",
+  "notes": "Pós-laboral. 1.ª chamada em 2026: 09–20/03.",
+  "confidence": "medium",
+  "last_checked": "2026-12-24",
+  "first_seen": "2026-12-17",
+  "portal": "https://fenix.tecnico.ulisboa.pt/fenixedu-connect/",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://tecnico.ulisboa.pt/en/education/study-at-tecnico/applications-and-admissions/masters/",
+    "quote": "https://tecnico.ulisboa.pt/en/education/study-at-tecnico/applications-and-admissions/masters/",
+    "fields": [
+     "portal"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "fcup-seguranca-informatica",
+  "name": "FCUP – Mestrado em Segurança Informática",
+  "type": "portugal",
+  "universities": [
+   "FCUP"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "field": "Segurança informática",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-04-02",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Por confirmar",
+  "funding": "DGES + BIs INESC TEC",
+  "requirements": {
+   "degree": "Licenciatura CS/afins",
+   "gpa_min": "",
+   "english": "",
+   "final_year_students_allowed": "",
+   "other": ""
+  },
+  "documents": [
+   "Ver SIGARRA"
+  ],
+  "url": "https://www.dcc.fc.up.pt/en/ensino/cursos/mestrado-em-seguranca-informatica",
+  "notes": "Página indica candidaturas fechadas (ligação para 2026/27). Sem datas 2027/28.",
+  "confidence": "medium",
+  "last_checked": "2026-12-20",
+  "first_seen": "2026-12-17",
+  "portal": null,
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "uminho-ciberseguranca",
+  "name": "UMinho – Mestrado em Cibersegurança",
+  "type": "portugal",
+  "universities": [
+   "UMinho"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "field": "Cibersegurança",
+  "language": "Português (maioria dos docentes pode lecionar em inglês a pedido; materiais maioritariamente em inglês)",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-07-15",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Por confirmar",
+  "funding": "DGES + BIs HASLab",
+  "requirements": {
+   "degree": "Informática/afins",
+   "gpa_min": "",
+   "english": "Não exigido",
+   "final_year_students_allowed": "",
+   "other": ""
+  },
+  "documents": [
+   "Certidão",
+   "CV"
+  ],
+  "url": "https://mcs.di.uminho.pt/",
+  "notes": "Ciclo 2026/27: fase única 4–15/07/2026, vagas esgotadas; datas 2027/28 ainda não publicadas",
+  "confidence": "high",
+  "last_checked": "2026-12-21",
+  "first_seen": "2026-12-17",
+  "portal": null,
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://mcs.di.uminho.pt/",
+    "quote": "https://mcs.di.uminho.pt/",
+    "fields": [
+     "language",
+     "notes"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ua-ciberseguranca",
+  "name": "UAveiro – Mestrado em Cibersegurança",
+  "type": "portugal",
+  "universities": [
+   "UA"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-02-12",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Por confirmar",
+  "funding": "DGES + BIs IT",
+  "requirements": {
+   "degree": "",
+   "gpa_min": "",
+   "english": "",
+   "final_year_students_allowed": "",
+   "other": ""
+  },
+  "documents": [
+   "Ver editais UA"
+  ],
+  "url": "https://www.ua.pt/pt/candidaturas-pos-grad",
+  "notes": "1.ª fase em 2026: 02–12/02. Abre muito cedo. | Verificar manualmente: a data 2027-02-12 pode ser o fim da 1.ª fase de 2026/27 (02–12/02/2026).",
+  "confidence": "medium",
+  "last_checked": "2026-12-20",
+  "first_seen": "2026-12-17",
+  "portal": null,
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "uc-engenharia-ciberseguranca",
+  "name": "UCoimbra – Mestrado em Engenharia de Cibersegurança",
+  "type": "portugal",
+  "universities": [
+   "UC"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "1 ano (60 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "~1500€",
+  "funding": "DGES",
+  "requirements": {
+   "degree": "",
+   "gpa_min": "",
+   "english": "",
+   "final_year_students_allowed": "",
+   "other": "5 anos de experiência profissional"
+  },
+  "documents": [],
+  "url": "https://apps.uc.pt/courses/EN/course/13321",
+  "notes": "Exige 5 anos de experiência.",
+  "confidence": "low",
+  "last_checked": "2026-12-19",
+  "first_seen": "2026-12-17",
+  "portal": null,
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "nova-fct-mei",
+  "name": "NOVA FCT – Mestrado em Engenharia Informática",
+  "type": "portugal",
+  "universities": [
+   "NOVA FCT"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "field": "Informática (adjacente)",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-31",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "1 250 €/ano (nacionais); 7 000 €/ano (estrangeiros); distinção para UE não indicada",
+  "funding": "Bolsa Santander Impulso Mestre (450 €) para o 1.º ano, candidatos novos com nota de licenciatura ≥17",
+  "requirements": {
+   "degree": "Licenciatura em Eng. Informática ou afim (avaliação curricular), ou equivalente; ou currículo reconhecido pelo Conselho Científico",
+   "gpa_min": "",
+   "english": "",
+   "final_year_students_allowed": "",
+   "other": "Critérios: classificação final, formação académica/científica, experiência profissional e eventual entrevista"
+  },
+  "documents": [],
+  "url": "https://www.fct.unl.pt/en/education/course/masters-computer-science-and-engineering",
+  "notes": "Fases 2027/28: 1.ª 04/01–31/03/2027; 2.ª 03/05–09/07/2027; 3.ª 01–06/09/2027. Taxa de aceitação 300 € (nacionais) ou 50% da propina (internacionais). Não indica se as candidaturas estão abertas hoje.",
+  "confidence": "medium",
+  "last_checked": "2026-12-24",
+  "first_seen": "2026-12-17",
+  "portal": "https://clip.fct.unl.pt/candidatura/segundo_ciclo",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.fct.unl.pt/en/education/course/masters-computer-science-and-engineering",
+    "quote": "https://www.fct.unl.pt/en/education/course/masters-computer-science-and-engineering",
+    "fields": [
+     "portal"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "isep-mei-ciberseguranca",
+  "name": "ISEP – MEI, Cibersegurança e Administração de Sistemas",
+  "type": "portugal",
+  "universities": [
+   "ISEP"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "field": "Cibersegurança/sistemas",
+  "language": "Português",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-07-02",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Por confirmar",
+  "funding": "DGES + BIs GECAD",
+  "requirements": {
+   "degree": "",
+   "gpa_min": "",
+   "english": "",
+   "final_year_students_allowed": "Sim, nas 3 fases",
+   "other": ""
+  },
+  "documents": [
+   "ID+NIF",
+   "Certidão",
+   "CV",
+   "Taxa"
+  ],
+  "url": "https://utporto.pt/education/courses/master/isep/949",
+  "notes": "Em 2026/27 a 1.ª fase foi 03/06–06/07/2026; edital 2027/28 por publicar. Finalistas aceites condicionalmente (edital 2026). | Anterior: 1.ª fase em 2026: 03/06–02/07, com fases até outubro. Boa opção de reserva.",
+  "confidence": "high",
+  "last_checked": "2026-12-24",
+  "first_seen": "2026-12-17",
+  "portal": null,
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ipleiria-ciberseguranca-forense",
+  "name": "IPLeiria – Mestrado em Cibersegurança e Informática Forense",
+  "type": "portugal",
+  "universities": [
+   "IPLeiria"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "field": "Cibersegurança + forense",
+  "language": "Português",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-04-16",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "1140€/ano",
+  "funding": "DGES + BIs PRR Centro+Ciberseguro",
+  "requirements": {
+   "degree": "Eng. Informática/afins",
+   "gpa_min": "",
+   "english": "Não",
+   "final_year_students_allowed": "Sim (declarar na candidatura)",
+   "other": "Taxa de candidatura 60€"
+  },
+  "documents": [
+   "Edital"
+  ],
+  "url": "https://www.ipleiria.pt/en/?p=16059",
+  "notes": "Editais 2026 da 1.ª fase saíram em março (diurno) e abril (pós-laboral); sem datas 2027/28. | Anterior: Diurno e pós-laboral. 1.ª fase deve ser em ~abril.",
+  "confidence": "medium",
+  "last_checked": "2026-12-24",
+  "first_seen": "2026-12-17",
+  "portal": "https://inforestudante.ipleiria.pt/nonio/security/login.do",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.ipleiria.pt/en/?p=16059",
+    "quote": "https://www.ipleiria.pt/en/?p=16059",
+    "fields": [
+     "portal"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ipvc-ciberseguranca",
+  "name": "IPVC – Mestrado em Cibersegurança",
+  "type": "portugal",
+  "universities": [
+   "IPVC"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "field": "Cibersegurança/forense (parceria com PJ)",
+  "language": "Português",
+  "duration": "2 anos letivos (regime pós-laboral)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Por confirmar",
+  "funding": "DGES",
+  "requirements": {
+   "degree": "Licenciatura em Eng. Informática, Eletrotécnica, Ciências Informáticas/Computação ou área afim, ou currículo reconhecido",
+   "gpa_min": "",
+   "english": "",
+   "final_year_students_allowed": "",
+   "other": ""
+  },
+  "documents": [
+   "Certidão",
+   "CV Europass"
+  ],
+  "url": "https://www.ipvc.pt/?p=3862",
+  "notes": "Pós-laboral, 2 anos, até 30 vagas, ESTG Viana do Castelo. Sem datas 2027/28. | Anterior: Só há edital de 2025/26.",
+  "confidence": "low",
+  "last_checked": "2026-12-21",
+  "first_seen": "2026-12-17",
+  "portal": "https://candidaturas.ipvc.pt/cssnet/page",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://www.ipvc.pt/?p=3862",
+    "quote": "https://www.ipvc.pt/?p=3862",
+    "fields": [
+     "duration",
+     "portal",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "upbeja-seguranca",
+  "name": "IPBeja – Mestrado em Engenharia de Cibersegurança e Cibercrime",
+  "type": "portugal",
+  "universities": [
+   "UP Beja"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "field": "Pentest/cibercrime/forense",
+  "language": "Português",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Por confirmar",
+  "funding": "DGES",
+  "requirements": {
+   "degree": "",
+   "gpa_min": "",
+   "english": "",
+   "final_year_students_allowed": "",
+   "other": ""
+  },
+  "documents": [],
+  "url": "https://www.ipbeja.pt/cursos/Mestrados/estig-m_engseg/Paginas/default.aspx",
+  "notes": "Curso agora designado Eng. de Cibersegurança e Cibercrime (ESTIG). Sem datas, propinas ou requisitos 2027/28. | Anterior: Sem dados de 2027. Verificação manual.",
+  "confidence": "low",
+  "last_checked": "2026-12-24",
+  "first_seen": "2026-12-17",
+  "portal": "https://portal.ipbeja.pt/cssnet/page",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.ipbeja.pt/cursos/Mestrados/estig-m_engseg/Paginas/default.aspx",
+    "quote": "https://www.ipbeja.pt/cursos/Mestrados/estig-m_engseg/Paginas/default.aspx",
+    "fields": [
+     "portal"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "unipd-cybersecurity",
+  "name": "Padova – MSc Cybersecurity",
+  "type": "low_tuition",
+  "universities": [
+   "Università degli Studi di Padova"
+  ],
+  "countries": [
+   "IT"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Out 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-01",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "2 950 €/ano (redução possível por ISEE); taxa de candidatura 60 €",
+  "funding": "Sem bolsas além da redução de propina por ISEE",
+  "requirements": {
+   "degree": "Licenciatura ≥3 anos com competências em informática/eng. da informação (programação, redes, SI)",
+   "gpa_min": "Requisitos por país (página separada)",
+   "english": "B2 (QECR)",
+   "final_year_students_allowed": "Por confirmar (fases 2 e 3 compatíveis)",
+   "other": "Só uma candidatura por ano letivo"
+  },
+  "documents": [
+   "Certificado de habilitações e notas (EN/IT)",
+   "Comprovativo de inglês B2",
+   "Documento de identificação"
+  ],
+  "url": "https://apply.unipd.it/courses/course/93-cybersecurity",
+  "notes": "Chamadas: 15/09–15/11/2026; 01/12/2026–01/03/2027; 01/04–01/06/2027 (esta última só para UE residentes em Itália e não-UE residentes). Estado atual não indicado.",
+  "confidence": "high",
+  "first_seen": "2026-12-17",
+  "last_checked": "2026-12-24",
+  "portal": "https://apply.unipd.it",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://apply.unipd.it/courses/course/93-cybersecurity",
+    "quote": "https://apply.unipd.it/courses/course/93-cybersecurity",
+    "fields": [
+     "portal"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "kau-cybersecurity",
+  "name": "Karlstad – MSc Cybersecurity",
+  "type": "tuition_free",
+  "universities": [
+   "Karlstad University"
+  ],
+  "countries": [
+   "SE"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Ago 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 € para UE/EEE",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "Licenciatura de 180 ECTS, incluindo 90 ECTS em ciência da computação",
+   "gpa_min": "",
+   "english": "Inglês 6 (secundário) ou equivalente",
+   "final_year_students_allowed": "Sim",
+   "other": "KAU-80917 via universityadmissions.se"
+  },
+  "documents": [
+   "Transcrições",
+   "Comprovativo de inscrição no último ano",
+   "Comprovativo de inglês",
+   "Passaporte/CC"
+  ],
+  "url": "https://www.kau.se/en/education/programmes-and-courses/programmes/TAMCY",
+  "notes": "Candidaturas abertas de 16/10/2026 a 15/01/2027. Início outono 2027.",
+  "confidence": "high",
+  "first_seen": "2026-12-17",
+  "last_checked": "2026-12-26",
+  "portal": "universityadmissions.se",
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ltu-cyber-security",
+  "name": "Luleå – MSc Cyber Security (campus ou à distância)",
+  "type": "tuition_free",
+  "universities": [
+   "Luleå University of Technology"
+  ],
+  "countries": [
+   "SE"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "2027-08-30",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 € para UE/EEE e Suíça (paga apenas material próprio)",
+  "funding": "Bolsas limitadas para estudantes internacionais; sem bolsas específicas para UE",
+  "requirements": {
+   "degree": "180 ECTS em CS, eng. informática, eletrotécnica ou afim, com 7,5 ECTS programação, 5 redes e 5 ML/IA",
+   "gpa_min": "",
+   "english": "Equivalente a English 6 (sueco)",
+   "final_year_students_allowed": "Possível, com condições",
+   "other": "À distância (LTU-97410, 20 vagas) ou campus Skellefteå (LTU-97409, 10 vagas)"
+  },
+  "documents": [
+   "Transcrições",
+   "Comprovativo de inscrição no último ano",
+   "Comprovativo de inglês",
+   "Comprovativo de cidadania UE"
+  ],
+  "url": "https://www.ltu.se/en/education/programme/tmcsa-master-programme-in-cyber-security",
+  "notes": "Candidaturas abertas, prazo 15/01/2027 para início a 30/08/2027.",
+  "confidence": "high",
+  "first_seen": "2026-12-17",
+  "last_checked": "2026-12-26",
+  "portal": "universityadmissions.se",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://www.ltu.se/en/education/programme/tmcsa-master-programme-in-cyber-security",
+    "quote": "https://www.ltu.se/en/education/programme/tmcsa-master-programme-in-cyber-security",
+    "fields": [
+     "start"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "bth-cyber-security",
+  "name": "BTH – MSc Cyber Security (Karlskrona)",
+  "type": "tuition_free",
+  "universities": [
+   "Blekinge Institute of Technology"
+  ],
+  "countries": [
+   "SE"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Ago 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 (UE/EEE)",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "Licenciatura técnica com ≥30 ECTS de informática (POO, algoritmos e estruturas de dados, SO, redes)",
+   "gpa_min": "",
+   "english": "English 6",
+   "final_year_students_allowed": "Sim",
+   "other": "≥24 ECTS de matemática (análise, álgebra linear, estatística, discreta)"
+  },
+  "documents": [
+   "Transcrições",
+   "Comprovativo de inglês",
+   "Comprovativo de cidadania UE"
+  ],
+  "url": "https://www.bth.se/english/education/programmes/masters-programme-in-cyber-security-120-credits",
+  "notes": "Página sem prazo de 2027 ou posterior; remete para universityadmissions.se. Propinas: UE/EEE isentos.",
+  "confidence": "medium",
+  "first_seen": "2026-12-17",
+  "last_checked": "2026-12-26",
+  "portal": "universityadmissions.se",
+  "sources": [
+   {
+    "date": "2026-12-23",
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "fields": [
+     "deadline_is_confirmed_2027"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "dtu-cse-cybersecurity",
+  "name": "DTU – MSc Computer Science and Engineering, especialização Cybersecurity",
+  "type": "tuition_free",
+  "universities": [
+   "Technical University of Denmark"
+  ],
+  "countries": [
+   "DK"
+  ],
+  "field": "Cibersegurança (especialização de MSc CSE)",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-01",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "0€ (UE)",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "BSc relevante com base forte em informática; seleção por pontos",
+   "gpa_min": "",
+   "english": "English B-level dinamarquês ou teste: IELTS Academic 6.5 (mín. 6.0 por secção), TOEFL iBT 4.5 (mín. 4.0 por secção; escala antiga 92/22) ou Cambridge CAE/CPE 180. Sem isenções da pontuação mínima",
+   "final_year_students_allowed": "Sim (diploma até 15/08)",
+   "other": "Vagas limitadas"
+  },
+  "documents": [
+   "Diploma/transcrições",
+   "Diploma supplement",
+   "Comprovativo de inglês",
+   "CV",
+   "Carta de motivação (por confirmar)"
+  ],
+  "url": "https://dtu.dk/da/english/education/graduate/msc-programmes/computer-science-and-engineering/specialization",
+  "notes": "Página geral sem prazos, requisitos, propinas nem bolsas; ver subpágina de cibersegurança.",
+  "confidence": "medium",
+  "first_seen": "2026-12-17",
+  "last_checked": "2026-12-26",
+  "portal": "DANS: https://dans.stads.dk/SelfUserRegistration/faces/WelcomePage.jspx",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.dtu.dk/english/education/graduate/application-and-admission/deadlines",
+    "quote": "https://www.dtu.dk/english/education/graduate/application-and-admission/deadlines | https://www.dtu.dk/english/education/graduate/application-and-admission/entry-requirements/language-tests-and-certificates | https://www.dtu.dk/english/education/graduate/application-and-admission/how-to-submit",
+    "fields": [
+     "applications_open",
+     "portal",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "utu-ict-cyber-security",
+  "name": "Turku – MSc ICT, Cyber Security track",
+  "type": "tuition_free",
+  "universities": [
+   "University of Turku"
+  ],
+  "countries": [
+   "FI"
+  ],
+  "field": "Cibersegurança (há também track de Criptografia)",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Ago 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-21",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 € para UE/EEE e Suíça",
+  "funding": "Sem bolsas no 1.º ano; subsídio para estágios e bolsa em programas de intercâmbio",
+  "requirements": {
+   "degree": "Pelo menos 180 ECTS ou três anos de estudo a tempo inteiro",
+   "gpa_min": "",
+   "english": "IELTS Academic 6.5 (mín. 6.0 por secção); TOEFL iBT 92 (escrita 22) ou 4.5 (mín. 4.0; testes desde 21/01/2026); PTE Academic 68 (escrita 61); Cambridge C1/C2 A-C. Anexar até 28/01/2027. Isenção com grau em inglês feito na UE/EEE",
+   "final_year_students_allowed": "Sim, com admissão condicional; diploma e certificado de notas até 15 ago. 2027",
+   "other": "Possível entrevista; só um track por programa"
+  },
+  "documents": [
+   "Carta de motivação (modelo obrigatório)",
+   "CV",
+   "Teste de inglês",
+   "Transcrições"
+  ],
+  "url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-cyber-security",
+  "notes": "Candidaturas de 7 a 21 jan. 2027 (15h00, hora da Finlândia); anexos até 28 jan. 2027. Início no final de agosto de 2027.",
+  "confidence": "medium",
+  "first_seen": "2026-12-17",
+  "last_checked": "2026-12-26",
+  "portal": "studyinfo.fi",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://www.utu.fi/en/study-at-utu/apply-to-masters-programmes",
+    "quote": "https://www.utu.fi/en/study-at-utu/apply-to-masters-programmes",
+    "fields": [
+     "deadline_is_confirmed_2027",
+     "deadline_selffunded",
+     "notes",
+     "requirements"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://www.utu.fi/en/study-at-utu/language-requirements-for-masters-degree-programmes",
+    "quote": "https://www.utu.fi/en/study-at-utu/language-requirements-for-masters-degree-programmes",
+    "fields": [
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "muni-cscs-information-security",
+  "name": "Masaryk (Brno) – MSc Computer Systems, Communication and Security",
+  "type": "low_tuition",
+  "universities": [
+   "Masaryk University"
+  ],
+  "countries": [
+   "CZ"
+  ],
+  "field": "Segurança da informação / redes / sistemas",
+  "language": "Inglês",
+  "duration": "2 anos",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-04-30",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "4 500 €/ano (sem valor específico UE); taxa de candidatura 900 CZK",
+  "funding": "Sem bolsa específica identificada",
+  "requirements": {
+   "degree": "Licenciatura em informática ou afim",
+   "gpa_min": "",
+   "english": "Mín. B2: IELTS 6,5 (nenhuma parte abaixo de 5,5); TOEFL iBT 85; PTE 58; Cambridge FCE (A/B), CAE ou CPE (A/B/C); Duolingo 115 com confirmação oficial de licenciatura em inglês. Validade máxima de 2 anos",
+   "final_year_students_allowed": "Sim, com declaração de conclusão prevista; licenciatura concluída até 30/06/2027",
+   "other": "Provável exame de admissão; taxa 900 CZK"
+  },
+  "documents": [
+   "Candidatura eletrónica",
+   "Comprovativo de pagamento da taxa"
+  ],
+  "url": "https://muni.cz/en/bachelors-and-masters-study-programmes/25300-computer-systems-communication-and-security",
+  "notes": "Candidaturas 15/12/2026 a 30/04/2027 (ingresso no outono de 2027). Estado atual e requisitos não indicados nesta página.",
+  "confidence": "high",
+  "first_seen": "2026-12-17",
+  "last_checked": "2026-12-23",
+  "portal": "IS MU e-application (is.muni.cz/prihlaska)",
+  "sources": [
+   {
+    "date": "2026-12-23",
+    "url": "https://www.fi.muni.cz/admission/international/guide.html",
+    "quote": "https://www.fi.muni.cz/admission/international/guide.html | https://www.fi.muni.cz/admission/international/info-master.html",
+    "fields": [
+     "portal",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "unipi-cybersecurity",
+  "name": "Pisa – MSc Cybersecurity",
+  "type": "low_tuition",
+  "universities": [
+   "Università di Pisa"
+  ],
+  "countries": [
+   "IT"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set/Out 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-02-01",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "446–2 900 €/ano consoante o país de origem (valores de 2026/27; os de 2027/28 costumam sair em junho); taxa de candidatura 30 €",
+  "funding": "Bolsa regional DSU Toscana (alojamento, refeições e isenção de propina); bolsa de mérito da UniPI no 2.º ano para o melhor aluno do 1.º ano; bolsas MAECI",
+  "requirements": {
+   "degree": "L-31/L-8; outras licenciaturas: ≥54 ECTS, dos quais ≥36 em ING-INF/01,03,05 ou INF/01 e ≥18 em matemática/física",
+   "gpa_min": "Média acumulada ≥ 75% da nota máxima (ex.: 15/20)",
+   "english": "B2",
+   "final_year_students_allowed": "Sim: aceita quem espera obter o grau estrangeiro até ao prazo de pré-inscrição",
+   "other": "Acesso livre (sem numerus clausus)"
+  },
+  "documents": [
+   "Transcrições",
+   "Comprovativo de inglês B2"
+  ],
+  "url": "https://cysec.unipi.it/",
+  "notes": "Prazos UE e propinas 2027/28 por confirmar.",
+  "confidence": "low",
+  "first_seen": "2026-12-17",
+  "last_checked": "2026-12-26",
+  "portal": "https://applymscenglish.unipi.it",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://applymscenglish.unipi.it/downloads/downloadpdf/bandicdl/2027/bando_10_wcy-lm_en.pdf",
+    "quote": "https://applymscenglish.unipi.it/downloads/downloadpdf/bandicdl/2027/bando_10_wcy-lm_en.pdf | https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/masters-degree-held-in-english/",
+    "fields": [
+     "applications_open",
+     "deadline_is_confirmed_2027",
+     "deadline_selffunded",
+     "funding",
+     "portal",
+     "requirements",
+     "tuition_eu_selffunded"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "halmstad-network-forensics",
+  "name": "Halmstad – MSc Network Forensics (60 ECTS)",
+  "type": "tuition_free",
+  "universities": [
+   "Halmstad University"
+  ],
+  "countries": [
+   "SE"
+  ],
+  "field": "Forense digital / de redes",
+  "language": "Inglês",
+  "duration": "1 ano (60 ECTS)",
+  "start": "2027-08-30",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0€ (UE)",
+  "funding": "Sem propinas",
+  "requirements": {
+   "degree": "Licenciatura em engenharia ou informática, com ≥90 créditos em computadores, comunicação digital, redes, informática ou forense digital (incl. 15 em redes e 7,5 em programação) e ≥15 créditos em matemática",
+   "gpa_min": "",
+   "english": "English 6 / nível 2",
+   "final_year_students_allowed": "Sim, inscritos no último ano da licenciatura, com documento oficial certificado pela instituição de que o grau deverá ser concluído até ao início do programa",
+   "other": "Membro da rede ECTEG"
+  },
+  "documents": [],
+  "url": "https://hh.se/master-nf",
+  "notes": "Edição do outono de 2027 confirmada: candidaturas de 16/10/2026 a 15/01/2027, aulas a partir de 30/08/2027, em Halmstad, a tempo inteiro.",
+  "confidence": "low",
+  "first_seen": "2026-12-17",
+  "last_checked": "2026-12-24",
+  "portal": "universityadmissions.se",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.hh.se/english/education/apply-to-halmstad-university/entry-requirements.html",
+    "quote": "https://www.hh.se/english/education/apply-to-halmstad-university/entry-requirements.html | https://www.hh.se/english/education/programmes/masters-programme-in-network-forensics.html",
+    "fields": [
+     "applications_open",
+     "deadline_is_confirmed_2027",
+     "deadline_selffunded",
+     "notes",
+     "requirements",
+     "start"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "type": "tuition_free",
+  "countries": [
+   "DK"
+  ],
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-01",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "0€ (UE)",
+  "funding": "Sem propinas",
+  "confidence": "low",
+  "last_checked": "2026-12-21",
+  "first_seen": "2026-12-17",
+  "id": "au-cs-cybersecurity",
+  "name": "Aarhus University – MSc Computer Science, especialização Cybersecurity",
+  "universities": [
+   "Aarhus University"
+  ],
+  "field": "Cibersegurança (especialização de MSc CS)",
+  "requirements": {
+   "degree": "BSc em Informática ou afim",
+   "gpa_min": "",
+   "english": "Comprovativo exigido (nível por confirmar)",
+   "final_year_students_allowed": "Por confirmar",
+   "other": ""
+  },
+  "documents": [
+   "Candidatura online",
+   "Transcrições",
+   "Comprovativo de inglês",
+   "CV"
+  ],
+  "url": "https://cs.au.dk/education/master/masters-specialisation-in-cybersecurity",
+  "notes": "Prazo 01/03 estimado (padrão dinamarquês para UE), por confirmar.",
+  "portal": "DANS",
+  "sources": [
+   {
+    "date": "2026-12-21",
+    "url": "https://masters.au.dk/computerscience",
+    "quote": "https://masters.au.dk/computerscience",
+    "fields": [
+     "portal"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "type": "tuition_free",
+  "countries": [
+   "DK"
+  ],
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-01",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "0€ (UE)",
+  "funding": "Sem propinas",
+  "confidence": "low",
+  "last_checked": "2026-12-24",
+  "first_seen": "2026-12-17",
+  "id": "itu-msc-cs",
+  "name": "IT University of Copenhagen – MSc Computer Science (cadeiras de segurança)",
+  "universities": [
+   "IT University of Copenhagen"
+  ],
+  "field": "Informática com opção de segurança",
+  "requirements": {
+   "degree": "Licenciatura em ciências da computação ou desenvolvimento de software (formação internacional equivalente avaliada caso a caso; experiência profissional não é considerada)",
+   "gpa_min": "3.0",
+   "english": "Nível B com média mín. 3,0, ou IELTS Academic 6.5, TOEFL iBT 4.5 (escala antiga 88) ou Cambridge CAE/CPE; IELTS/TOEFL com ≤ 2 anos a 1/03. Possível dispensa com licenciatura lecionada em inglês ou exame secundário em inglês na UE",
+   "final_year_students_allowed": "Por confirmar",
+   "other": "Carta de conformidade (form of compliance) e Statement of Purpose em inglês; requisitos obrigatórios em programação, matemática discreta, algoritmos, bases de dados e engenharia de software; avaliação 50% notas e 50% candidatura global"
+  },
+  "documents": [
+   "Candidatura online",
+   "Transcrições",
+   "Comprovativo de inglês"
+  ],
+  "url": "https://en.itu.dk/Programmes/MSc-Programmes/Applying-to-an-MSc-programme/Admission-requirements-CS",
+  "notes": "Prazo 01/03 estimado, por confirmar. Não é mestrado só de ciber.",
+  "portal": "DANS: https://dans.stads.dk/SelfUserRegistration/faces/WelcomePage.jspx (abre em meados de janeiro)",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://en.itu.dk/Programmes/MSc-Programmes/Applying-to-an-MSc-programme/English-B-level",
+    "quote": "https://en.itu.dk/Programmes/MSc-Programmes/Applying-to-an-MSc-programme/English-B-level | https://en.itu.dk/Programmes/MSc-Programmes/Applying-to-an-MSc-programme/How-to-make-your-application",
+    "fields": [
+     "applications_open",
+     "portal",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "hs-leiden-master-digital-forensics",
+  "name": "Master Digital Forensics (full-time) – Leiden University of Applied Sciences",
+  "type": "low_tuition",
+  "universities": [
+   "Leiden University of Applied Sciences (HSD Campus, The Hague)"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "field": "Digital forensics",
+  "language": "Inglês",
+  "duration": "1 ano",
+  "start": "2027-09",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-05-01",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "2 771 €/ano em 2027/28 (propina estatutária UE/EEE)",
+  "funding": "Sem bolsa específica identificada",
+  "requirements": {
+   "degree": "Licenciatura em ICT com especialização Forensic IT (acesso direto); informática/CS/ICT/bioinformática exigem minor Digital Forensics ou pré-mestrado",
+   "gpa_min": null,
+   "english": "IELTS Academic 6,0 (sem mínimo por secção); TOEFL iBT 80; Cambridge First (FCE) nota B ou C; PTE Academic 61; LanguageCert Academic 65; TOEIC 865 (L&R) e 335 (S&W). Isenção com licenciatura ou mestrado lecionado em inglês (validado)",
+   "final_year_students_allowed": "Sim, via o minor Digital Forensics",
+   "other": "Recém-licenciados são aceites (FAQ); programa orientado a profissionais"
+  },
+  "documents": [
+   "Prova de licenciatura ou equivalente",
+   "Prova de inglês académico",
+   "Processo de intake para diplomados profissionais (se aplicável)"
+  ],
+  "url": "https://www.hsleiden.nl/mdf",
+  "notes": "Prazo para estudantes internacionais: 1/05/2027 (a página não distingue UE de não-UE); prazo geral: 15/08/2027. Diploma UE/EEE: documentos certificados até 31/05/2027. Com diploma estrangeiro, recomendam candidatura antes do fim do ano civil.",
+  "confidence": "medium",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-18",
+  "portal": "Studielink, seguido do intake online da Hogeschool Leiden (convite por email)",
+  "sources": [
+   {
+    "date": "2026-12-26",
+    "url": "https://www.hsleiden.nl/master/digital-forensics-fulltime/requirements-and-enrolment",
+    "quote": "https://www.hsleiden.nl/master/digital-forensics-fulltime/requirements-and-enrolment | https://www.hsleiden.nl/studeren/inschrijven/kosten",
+    "fields": [
+     "deadline_selffunded",
+     "notes",
+     "portal",
+     "requirements",
+     "tuition_eu_selffunded"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "eu-inspire-piraeus-advanced-cybersecurity",
+  "name": "MSc Advanced Cybersecurity Technologies & Governance by Research (EU-iNSPIRE) – Univ. Piraeus",
+  "type": "tuition_free",
+  "universities": [
+   "University of Piraeus"
+  ],
+  "countries": [
+   "GR"
+  ],
+  "field": "Cibersegurança, governance e investigação",
+  "language": "Inglês",
+  "duration": "3 semestres, 90 ECTS (online)",
+  "start": "Edição 2027-28 não confirmada",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Gratuito para cidadãos UE/EEA elegíveis (taxa de candidatura única de 200 €)",
+  "funding": "Sem bolsa; propinas isentas para elegíveis",
+  "requirements": {
+   "degree": "Licenciatura reconhecida",
+   "gpa_min": null,
+   "english": "Certificado de inglês exigido (nível não indicado)",
+   "final_year_students_allowed": null,
+   "other": "90 ECTS em três semestres; tese de 30 ECTS"
+  },
+  "documents": [
+   "Diploma de licenciatura reconhecido",
+   "Prova de proficiência em inglês"
+  ],
+  "url": "https://digital-skills-jobs.europa.eu/en/learning-space/training-catalogue/msc-advanced-cybersecurity-technologies-governance-research",
+  "notes": "Candidaturas 2026-27 encerradas. Datas 2027/28 não publicadas (apenas subscrição de newsletter).",
+  "confidence": "medium",
+  "last_checked": "2026-12-24",
+  "first_seen": "2026-12-18",
+  "portal": null,
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "secclo-security-cloud-computing",
+  "name": "Master's Programme in Security and Cloud Computing (SECCLO) - Erasmus Mundus",
+  "type": "erasmus_mundus",
+  "universities": [
+   "Aalto University",
+   "DTU",
+   "EURECOM",
+   "KTH",
+   "NTNU",
+   "University of Tartu"
+  ],
+  "countries": [
+   "Finlândia",
+   "Dinamarca",
+   "França",
+   "Suécia",
+   "Noruega",
+   "Estónia"
+  ],
+  "field": "Segurança e cloud computing (sistemas seguros e computação distribuída)",
+  "language": "English (não confirmado na página oficial)",
+  "duration": null,
+  "start": null,
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Por confirmar (sem propinas para admitidos em Erasmus Mundus, segundo Study in Norway)",
+  "funding": "Bolsas Erasmus Mundus (valores não confirmados)",
+  "requirements": {
+   "degree": null,
+   "gpa_min": null,
+   "english": null,
+   "final_year_students_allowed": null,
+   "other": "Por confirmar em secclo.eu"
+  },
+  "documents": [],
+  "url": "https://secclo.eu/",
+  "notes": "Programa encerrado: a última admissão foi no outono de 2024 e não haverá mais entradas. O sucessor indicado é o CYBERSURE (https://cybersure-master.eu/), coordenado pela NTNU.",
+  "confidence": "medium",
+  "last_checked": "2026-12-23",
+  "first_seen": "2026-12-19",
+  "portal": null,
+  "sources": [
+   {
+    "date": "2026-12-23",
+    "url": "https://www.secclo.eu/admission/admission/",
+    "quote": "https://www.secclo.eu/admission/admission/",
+    "fields": [
+     "applications_open",
+     "notes"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "kuleuven-master-cybersecurity",
+  "name": "Master of Cybersecurity (KU Leuven)",
+  "type": "low_tuition",
+  "universities": [
+   "KU Leuven"
+  ],
+  "countries": [
+   "Bélgica"
+  ],
+  "field": "Cibersegurança (mestrado avançado, 1 ano)",
+  "language": "English",
+  "duration": "1 ano (60 ECTS)",
+  "start": null,
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Por confirmar (calculadora KU Leuven; fontes de terceiros contraditórias)",
+  "funding": null,
+  "requirements": {
+   "degree": "Licenciatura/bacharelato em engenharia eletrotécnica, informática ou matemática (tipicamente 2 de 3 áreas); graus fora de Flandres passam por processo de admissão",
+   "gpa_min": null,
+   "english": null,
+   "final_year_students_allowed": null,
+   "other": "60 ECTS, ensino em inglês; requisitos de admissão numa página separada"
+  },
+  "documents": [],
+  "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_56224748.htm",
+  "notes": "Prazos não confirmados. Não assumir propina baixa antes de verificar.",
+  "confidence": "medium",
+  "last_checked": "2026-12-20",
+  "first_seen": "2026-12-19",
+  "portal": null,
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "rub-applied-it-security",
+  "name": "Applied IT Security (M.Sc.) – Ruhr-Universität Bochum",
+  "type": "tuition_free",
+  "universities": [
+   "Ruhr-Universität Bochum"
+  ],
+  "countries": [
+   "Alemanha"
+  ],
+  "field": "Segurança informática aplicada",
+  "language": "German e English",
+  "duration": "6 semestres",
+  "start": null,
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "18 000 € indicados (sem especificar UE ou autofinanciados; ver is-its.org)",
+  "funding": null,
+  "requirements": {
+   "degree": "Sem requisito formal; disciplinas adequadas (informática, TI, eletrotécnica, matemática, física)",
+   "gpa_min": null,
+   "english": "Não indicado (ensino em alemão e inglês)",
+   "final_year_students_allowed": null,
+   "other": "Requisitos linguísticos e de admissão não confirmados"
+  },
+  "documents": [],
+  "url": "https://studienangebot.ruhr-uni-bochum.de/en/applied-it-security/master-1-subject",
+  "notes": "Início em semestre de inverno e de verão. Sem datas de 2027/28 confirmadas.",
+  "confidence": "low",
+  "last_checked": "2026-12-24",
+  "first_seen": "2026-12-19",
+  "portal": null,
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "su-information-security",
+  "name": "Master's Programme in Information Security (SMINO) – Stockholm University",
+  "type": "tuition_free",
+  "universities": [
+   "Stockholm University"
+  ],
+  "countries": [
+   "SE"
+  ],
+  "field": "Segurança da informação",
+  "language": "Inglês (confirmar)",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Set 2027",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 € para cidadãos da UE/EEE e Suíça",
+  "funding": "Sem propinas para UE/EEE e Suíça; as bolsas da universidade e do Swedish Institute destinam-se a estudantes de fora da UE/EEE/Suíça que pagam propinas",
+  "requirements": {
+   "degree": "Licenciatura de 180 ECTS em qualquer área principal",
+   "gpa_min": "Não indicado (seleção por notas, relevância e carta de motivação)",
+   "english": "English 6 / nível 2",
+   "final_year_students_allowed": "Sim, admissão condicional: notas até ao penúltimo ano e declaração oficial certificada pela instituição de que o grau deverá ser concluído até ao início do programa",
+   "other": "Primeira ronda apenas (meados de out. a meados de jan.); documentos novos exigidos"
+  },
+  "documents": [
+   "SMINO Application Summary Sheet (PDF obrigatório, novo processo de seleção para o outono de 2027), com a carta de motivação incluída na secção 'Selection Questions'",
+   "Documentos académicos comprovativos, submetidos em universityadmissions.se",
+   "Uma ficha separada por cada programa, se houver candidatura a mais do que um"
+  ],
+  "url": "https://www.su.se/english/education/course-catalogue/sm/smino",
+  "notes": "Só aceita candidaturas na 1.ª ronda. Novidade para o outono de 2027: é obrigatória a Application Summary Sheet (PDF) com carta de motivação, entregue com os documentos académicos em universityadmissions.se.",
+  "confidence": "medium",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-20",
+  "portal": "universityadmissions.se",
+  "sources": [
+   {
+    "date": "2026-12-23",
+    "url": "https://www.su.se/english/divisions/department-of-computer-and-systems-sciences/education/study-with-us/masters-application-faq",
+    "quote": "https://www.su.se/english/divisions/department-of-computer-and-systems-sciences/education/study-with-us/masters-application-faq | https://www.su.se/english/education/course-catalogue/sm/smino | https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships",
+    "fields": [
+     "applications_open",
+     "deadline_is_confirmed_2027",
+     "deadline_selffunded",
+     "funding",
+     "notes",
+     "requirements",
+     "tuition_eu_selffunded"
+    ]
+   },
+   {
+    "date": "2026-12-26",
+    "url": "https://www.su.se/english/education/course-catalogue/sm/smino",
+    "quote": "https://www.su.se/english/education/course-catalogue/sm/smino",
+    "fields": [
+     "documents"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "btu-cyber-security-msc",
+  "name": "Cyber Security M.Sc. – BTU Cottbus-Senftenberg",
+  "type": "tuition_free",
+  "universities": [
+   "BTU Cottbus-Senftenberg"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês (confirmar)",
+  "duration": "Não indicado",
+  "start": "Semestre de inverno apenas",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Não indicado (universidades públicas alemãs não cobram propinas de semestre a UE; confirmar)",
+  "funding": "Não indicado",
+  "requirements": {
+   "degree": "Licenciatura em informática ou afins",
+   "gpa_min": "Não indicado",
+   "english": "Certificado de inglês obrigatório; carta MOI não aceite. Nível específico do programa não indicado na página; regra geral da BTU para mestrados em inglês: TOEFL iBT 79 ou equivalente.",
+   "final_year_students_allowed": "Sim, com confirmação de conclusão",
+   "other": "Base sólida em ciência da computação teórica, matemática, SO, redes e programação"
+  },
+  "documents": [
+   "Diploma e registo de notas",
+   "Certificado de acesso",
+   "CV",
+   "Prova de inglês",
+   "Passaporte"
+  ],
+  "url": "https://www.b-tu.de/en/cybersecurity-ms/admission",
+  "notes": "Prazos publicados só para inverno 2026/27 (UE via uni-assist: 01/03–15/08/2026). Datas de 2027/28 não confirmadas.",
+  "confidence": "low",
+  "last_checked": "2026-12-24",
+  "first_seen": "2026-12-20",
+  "portal": "uni-assist (habilitação estrangeira); myBTU (habilitação alemã)",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.b-tu.de/en/cybersecurity-ms/admission",
+    "quote": "https://www.b-tu.de/en/cybersecurity-ms/admission | https://www.b-tu.de/en/study/before-studying/application-admission-enrollment/master-degree-programmes/8-m-foreign-education-foreign-citizen",
+    "fields": [
+     "portal",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "uoulu-cyber-security-specialisation",
+  "name": "Master's in Computer Science and Engineering (especialização Cyber Security) – Univ. Oulu",
+  "type": "tuition_free",
+  "universities": [
+   "University of Oulu"
+  ],
+  "countries": [
+   "FI"
+  ],
+  "field": "Ciência da computação com especialização em cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Outono 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-21",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "Gratuito para UE/EEE (10 000 € só para não-UE/EEE)",
+  "funding": "Isenção de 30% da propina no 2.º ano (só para estudantes não-UE/EEE que pagam propina)",
+  "requirements": {
+   "degree": "Licenciatura de 180 ECTS em informática ou afim",
+   "gpa_min": "Não indicado",
+   "english": "IELTS Academic 6.5 (mín. 6.0 por secção); TOEFL iBT 4.5 (mín. 4.0; testes desde 21/01/2026) ou 92 (antes); PTE Academic 68 (escrita 61); Cambridge C1 Advanced C. Aceite também licenciatura UE/EEE com pelo menos 3 ECTS de inglês no Suplemento ao Diploma",
+   "final_year_students_allowed": "Sim, com admissão condicional: concluir o grau e entregar o diploma final até 30/07/2027; enviar o certificado de notas mais recente com a candidatura",
+   "other": "Candidaturas via studyinfo.fi"
+  },
+  "documents": [
+   "Diploma e registo de notas",
+   "Documentos via studyinfo.fi"
+  ],
+  "url": "https://www.oulu.fi/en/apply/masters-computer-science-and-engineering",
+  "notes": "Candidatura conjunta de 07.01.2027 a 21.01.2027 via Studyinfo",
+  "confidence": "medium",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-20",
+  "portal": "studyinfo.fi",
+  "sources": [
+   {
+    "date": "2026-12-22",
+    "url": "https://www.oulu.fi/en/apply/masters-computer-science-and-engineering",
+    "quote": "https://www.oulu.fi/en/apply/masters-computer-science-and-engineering",
+    "fields": [
+     "applications_open",
+     "deadline_is_confirmed_2027",
+     "deadline_selffunded",
+     "funding",
+     "notes"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://www.oulu.fi/en/apply/how-apply/applying-masters-programmes/language-requirements-for-masters-degrees",
+    "quote": "https://www.oulu.fi/en/apply/how-apply/applying-masters-programmes/language-requirements-for-masters-degrees | https://www.oulu.fi/en/apply/how-apply/eligibility",
+    "fields": [
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "elte-spectro-cybersecurity",
+  "name": "SPECTRO – Cybersecurity MSc (EIT Digital Master School) – ELTE",
+  "type": "low_tuition",
+  "universities": [
+   "ELTE (Budapeste)"
+  ],
+  "countries": [
+   "HU"
+  ],
+  "field": "Cibersegurança",
+  "language": "Inglês (B2 oral e escrito)",
+  "duration": "2 anos, 4 semestres (120 ECTS)",
+  "start": "1 set (intake de setembro)",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "2 500 €/semestre para UE/EEE (5 000 €/ano); taxa de candidatura 75 €; depósito reembolsável 500 €",
+  "funding": "Bolsas e possível desconto de 50% na propina (sem detalhes de elegibilidade)",
+  "requirements": {
+   "degree": "Licenciatura de 180 ECTS ou equivalente",
+   "gpa_min": "Não indicado (ranking por excelência, CV e carta de motivação)",
+   "english": "B2 oral e escrito",
+   "final_year_students_allowed": "Sim, admissão condicional",
+   "other": "Admissão centralizada pela EIT Digital Master School"
+  },
+  "documents": [
+   "Diploma",
+   "Registo de notas",
+   "CV",
+   "Carta de motivação",
+   "Carta de recomendação",
+   "Passaporte",
+   "Certificado de línguas"
+  ],
+  "url": "https://masterschool.eitdigital.eu/application/",
+  "notes": "Prazo de 22/05/2026 é do intake de 2026. Prazo de 2027 por confirmar.",
+  "confidence": "medium",
+  "last_checked": "2026-12-26",
+  "first_seen": "2026-12-20",
+  "portal": null,
+  "sources": [],
+  "cycle": "2027/28",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "skovde-privacy-information-cyber-security",
+  "name": "Privacy, Information and Cybersecurity – Master's Programme (MSc, 120 ECTS)",
+  "type": "tuition_free",
+  "universities": [
+   "University of Skövde (Högskolan i Skövde)"
+  ],
+  "countries": [
+   "Suécia"
+  ],
+  "field": "Cibersegurança, privacidade e proteção de dados, gestão de segurança da informação, criptologia prática, segurança IoT",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS); período de estudo de 30 ago. 2027 a 3 jun. 2029",
+  "start": "2027-09",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 € (cidadãos UE/EEE isentos de propinas)",
+  "funding": "Sem propinas para cidadãos UE. Não há bolsa específica do programa para cidadãos UE.",
+  "requirements": {
+   "degree": "Licenciatura de pelo menos 180 ECTS em informática, ciências da computação ou área semelhante",
+   "gpa_min": null,
+   "english": "English 6 / English level 2, normalmente comprovado por teste (IELTS/TOEFL). Inglês C2 sem certificado provavelmente não basta: confirmar no universityadmissions.se",
+   "final_year_students_allowed": "Sim; quem está a terminar o último semestre pode ser considerado, desde que apresente o diploma de licenciatura à chegada (condição para a matrícula)",
+   "other": "Candidatura no universityadmissions.se com o código HS-41323 (presencial). Existe também uma versão à distância (HS-41324)"
+  },
+  "documents": [
+   "Certificado de habilitações/diploma ou declaração de frequência",
+   "Comprovativo de inglês",
+   "Passaporte/CC"
+  ],
+  "url": "https://www.his.se/en/privacy-information-cyber-security",
+  "portal": "https://www.universityadmissions.se",
+  "notes": "Programa novo face à lista: não há nenhum programa de Skövde na lista. O perfil de privacidade/GRC + segurança técnica encaixa bem. evidence_quote: \"16 October 2026 - 15 January 2027\"",
+  "confidence": "high",
+  "cycle": "2027/28",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.his.se/en/education/admission/bachelor-master-programme-students/how-to-apply/degree-seeking-student/",
+    "quote": "https://www.his.se/en/education/admission/bachelor-master-programme-students/how-to-apply/degree-seeking-student/",
+    "fields": [
+     "requirements"
+    ]
+   }
+  ],
+  "first_seen": "2026-12-21",
+  "last_checked": "2026-12-26",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ju-cybersecurity-master",
+  "name": "Cybersecurity (Master, 120 ECTS) – programa TACVJ",
+  "type": "tuition_free",
+  "universities": [
+   "Jönköping University (School of Engineering)"
+  ],
+  "countries": [
+   "Suécia"
+  ],
+  "field": "Cibersegurança: infraestruturas críticas, ethical hacking, resposta a incidentes",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "2027-09",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 € (cidadãos UE/EEE isentos)",
+  "funding": "Sem propinas para cidadãos UE",
+  "requirements": {
+   "degree": "Licenciatura (180 ECTS) com pelo menos 90 ECTS em Computer Science, Informatics, Information Systems, Computer Engineering ou equivalente",
+   "gpa_min": null,
+   "english": "Comprovativo de inglês obrigatório (tipo de prova por confirmar)",
+   "final_year_students_allowed": "Sim; finalistas entregam declaração da universidade (serviços académicos ou de exames) a certificar que são estudantes ativos no último semestre",
+   "other": "Código HJ-MU107 no universityadmissions.se. Também existe a via 'JU Direct', com admissão contínua. A seleção é feita pelo mérito académico"
+  },
+  "documents": [
+   "Diploma de licenciatura ou declaração de finalista",
+   "Transcrição de notas",
+   "Tese de licenciatura (só se o programa exigir)",
+   "Comprovativo de inglês",
+   "Passaporte ou cartão de identidade (UE)",
+   "Carta de motivação (500–1000 palavras)"
+  ],
+  "url": "https://ju.se/en/study-at-ju/our-programmes/master-programmes/cybersecurity-master-autumn-2027-mu107.html",
+  "portal": "https://www.universityadmissions.se",
+  "notes": "Candidatura direta à JU (JU Direct Application) aberta de 16 de outubro a 2 de maio, documentos até 15 de maio (página geral de mestrados; abre a 16/10/2026). A página do programa mostra agora o prazo do ciclo de outono de 2028 (15/01/2028).",
+  "confidence": "medium",
+  "cycle": "2027/28",
+  "sources": [
+   {
+    "date": "2026-12-23",
+    "url": "https://ju.se/en/education/how-to-apply",
+    "quote": "https://ju.se/en/education/how-to-apply | https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "fields": [
+     "applications_open",
+     "deadline_is_confirmed_2027",
+     "notes"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "url": "https://ju.se/en/study-at-ju/application-and-admission/how-to-apply---masters.html",
+    "quote": "https://ju.se/en/study-at-ju/application-and-admission/how-to-apply---masters.html",
+    "fields": [
+     "documents",
+     "requirements"
+    ]
+   },
+   {
+    "date": "2026-12-26",
+    "url": "https://ju.se/en/education/how-to-apply/how-to-apply---masters",
+    "quote": "https://ju.se/en/education/how-to-apply/how-to-apply---masters",
+    "fields": [
+     "notes"
+    ]
+   }
+  ],
+  "first_seen": "2026-12-21",
+  "last_checked": "2026-12-26",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ulb-master-cybersecurity-cryptanalysis-forensics",
+  "name": "Master in Cybersecurity – focus Cryptanalysis and Forensics (M-SECUC, 120 ECTS)",
+  "type": "low_tuition",
+  "universities": [
+   "Université libre de Bruxelles (ULB)",
+   "UCLouvain",
+   "Université de Namur",
+   "École Royale Militaire",
+   "Haute École Bruxelles-Brabant",
+   "Haute École Libre de Bruxelles Ilya Prigogine"
+  ],
+  "countries": [
+   "Bélgica"
+  ],
+  "field": "Criptografia/criptanálise, forense digital, sistemas e redes, gestão de segurança, engenharia de software seguro, aspetos jurídicos e éticos",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS), com estágio obrigatório (~12 semanas) e dissertação",
+  "start": "2027-09",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Estudantes europeus: 1194 € (taxa completa), 835 € (rendimento intermédio), 374 € (rendimento modesto) ou 0 € (bolseiros SAE/DGD). A página não indica o ano letivo; 2027/28 por confirmar",
+  "funding": "Sem bolsa do programa. Propina pública baixa",
+  "requirements": {
+   "degree": "Por confirmar (a secção 'Access conditions' está vazia na página). É provável que exija licenciatura em informática/engenharia",
+   "gpa_min": null,
+   "english": "Por confirmar",
+   "final_year_students_allowed": "Por confirmar",
+   "other": "Diploma conjunto interuniversitário, com aulas em Bruxelas, Louvain-la-Neuve e Namur. Na campanha de 2026/27, o prazo geral da ULB para pedidos de inscrição era 30 set. (prazo de 2027/28 por confirmar)"
+  },
+  "documents": [
+   "Por confirmar (portal de candidaturas da ULB)"
+  ],
+  "url": "https://www.ulb.be/en/programme/m-secuc",
+  "portal": "https://www.ulb.be/en/enrolment/submit-an-application",
+  "notes": "Deduplicação: é o mesmo mestrado interuniversitário que serve de ponto de entrada ao CYBERUS (focus M-SECUM), mas este focus é a via autónoma e não Erasmus Mundus, por isso não é duplicado do 'cyberus'. evidence_quote: \"which jointly deliver a single diploma\"",
+  "confidence": "medium",
+  "cycle": "2027/28",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.ulb.be/en/enrolment/tuitions-fees",
+    "quote": "https://www.ulb.be/en/enrolment/tuitions-fees",
+    "fields": [
+     "tuition_eu_selffunded"
+    ]
+   }
+  ],
+  "first_seen": "2026-12-21",
+  "last_checked": "2026-12-24",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "upc-master-cybersecurity",
+  "name": "Master's degree in Cybersecurity (MCYBERS, 60 ECTS)",
+  "type": "low_tuition",
+  "universities": [
+   "Universitat Politècnica de Catalunya (UPC) – ETSETB e FIB"
+  ],
+  "countries": [
+   "Espanha"
+  ],
+  "field": "Cibersegurança (redes, sistemas, software, criptografia)",
+  "language": "Inglês",
+  "duration": "1 ano (60 ECTS), presencial, início em setembro",
+  "start": "2027-09",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Por confirmar. Resultados de pesquisa em páginas UPC indicam cerca de 1 162 € (página UPC) ou cerca de 3 267 € (site do programa) para residentes UE; ambos abaixo de 5000 €",
+  "funding": "Sem bolsa do programa identificada",
+  "requirements": {
+   "degree": "Licenciaturas recomendadas: Telecomunicações, Informática, Sistemas Eletrónicos, Engenharia de Redes e afins (outras, excecionalmente, com complementos)",
+   "gpa_min": null,
+   "english": "B2, comprovado na matrícula",
+   "final_year_students_allowed": "Por confirmar",
+   "other": "Seleção: informação académica 65 %, percurso/experiência profissional 35 %. A pré-inscrição estava fechada; datas de 2027/28 por confirmar. A lista de admitidos costuma sair em julho"
+  },
+  "documents": [
+   "CV",
+   "Certificado de habilitações",
+   "Comprovativo de inglês B2"
+  ],
+  "url": "https://cybersecurity.masters.upc.edu",
+  "portal": "https://www.upc.edu/en/masters/cybersecurity",
+  "notes": "Mestrado de 1 ano (60 ECTS). Verificar se um mestrado de 60 ECTS satisfaz os objetivos do estudante. evidence_quote: \"comprises 60 ECTS credits and is taught entirely in English\"",
+  "confidence": "low",
+  "cycle": "2027/28",
+  "sources": [],
+  "first_seen": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "tudelft-msc-cs-cyber-security-theme",
+  "name": "MSc Computer Science – tema Cyber Security",
+  "type": "low_tuition",
+  "universities": [
+   "Delft University of Technology (TU Delft)"
+  ],
+  "countries": [
+   "Países Baixos"
+  ],
+  "field": "Ciências da computação com tema de cibersegurança (escolhem-se 2 de 11 temas)",
+  "language": "Inglês",
+  "duration": "2 anos (120 EC)",
+  "start": "2027-09",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-04-01",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "2 771 €/ano (propina legal 2027/28, cidadãos UE/EEE)",
+  "funding": "Propina legal; possível empréstimo estatal NL para cidadãos UE com menos de 30 anos (por confirmar)",
+  "requirements": {
+   "degree": "Licenciatura em engenharia em Computer Science ou área próxima, com boas notas nas disciplinas-chave",
+   "gpa_min": "Média mínima de 75% (CGPA); pelo menos 120 ECTS em disciplinas de Informática",
+   "english": "IELTS Academic 7.0 (mín. 6.5 por secção) ou TOEFL iBT 100 (22 por secção; nova escala após 21 jan. 2026: 5/4.5) ou Cambridge C1/C2 ≥185; teste com menos de 2 anos",
+   "final_year_students_allowed": "Sim, mas o grau tem de estar concluído antes do início do ano letivo",
+   "other": "GRE General Test obrigatório para diplomas internacionais. Agregadores indicam prazo UE a 1 abr. 2027, não confirmado em página oficial"
+  },
+  "documents": [
+   "Por confirmar (Studielink + osiaan.tudelft.nl)",
+   "Resultado GRE",
+   "Comprovativo de inglês"
+  ],
+  "url": "https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science",
+  "portal": "https://osiaan.tudelft.nl",
+  "notes": "A página de prazos não indica o ano: candidaturas abrem a 15 out.; UE/EFTA até 1 abr. (23:59 CEST); não-UE (Computer Science) até 15 jan. (23:59 CET). Confirmar que se aplica a 2027/28.",
+  "confidence": "low",
+  "cycle": "2027/28",
+  "sources": [
+   {
+    "date": "2026-12-22",
+    "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements",
+    "quote": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements | https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/dates-deadlines | https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science/admission-and-application",
+    "fields": [
+     "notes",
+     "requirements"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/dates-deadlines",
+    "quote": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/dates-deadlines | https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances",
+    "fields": [
+     "deadline_selffunded",
+     "tuition_eu_selffunded"
+    ]
+   }
+  ],
+  "first_seen": "2026-12-21",
+  "last_checked": "2026-12-24",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "uia-cybersecurity-management",
+  "name": "Master's Programme in Cybersecurity Management",
+  "type": "tuition_free",
+  "universities": [
+   "University of Agder (UiA)"
+  ],
+  "countries": [
+   "Noruega"
+  ],
+  "field": "Gestão de cibersegurança / GRC (pessoas, processos, tecnologia, enquadramento legal e ético)",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "2027-08 (outono 2027)",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-01",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 € para UE/EEE (só taxa semestral). Propinas apenas para cidadãos de fora da UE/EEE/Suíça.",
+  "funding": "Universidade pública norueguesa sem propinas para cidadãos da UE/EEE",
+  "requirements": {
+   "degree": "Licenciatura de pelo menos 180 ECTS, com pelo menos 80 ECTS em SI/TIC/informática, gestão ou organização. Se for de gestão, também 30 ECTS em SI/TIC.",
+   "gpa_min": "Média ponderada equivalente a C ou superior (escala norueguesa)",
+   "english": "IELTS Academic 6.0, TOEFL iBT 80 (4 pontos em testes após 21-01-2026), PTE Academic 62 ou Cambridge B2 First com A, C1 Advanced ou C2 Proficiency; IELTS, TOEFL e PTE válidos por 2 anos",
+   "final_year_students_allowed": "Sim, se terminar o grau no semestre da primavera: diploma e notas finais carregados até 1 de julho",
+   "other": "Inclui estágio opcional e mobilidade opcional no 3.º semestre"
+  },
+  "documents": [
+   "Diploma e certificado de notas da licenciatura",
+   "Prova de inglês",
+   "Documento de identificação"
+  ],
+  "url": "https://uia.no/english/studies/programmes/cybersecurity-management-master",
+  "portal": "Søknadsweb (UiA)",
+  "notes": "Variante GRC muito alinhada com o perfil. A página indica outono 2027 e candidaturas UE/EEE de 1 de fevereiro a 1 de março, sem indicar o ano. Atenção: em Portugal a licenciatura conclui em julho, por isso convém confirmar as regras de admissão condicional. evidence_quote: \"From 1 February to 1 March\"",
+  "confidence": "medium",
+  "sources": [
+   {
+    "data": "2026-12-22",
+    "url": "https://uia.no/english/studies/programmes/cybersecurity-management-master",
+    "citacao": "Autumn 2027 ... EU/EEA applicants: From 1 February to 1 March",
+    "campos": [
+     "start",
+     "deadline_selffunded",
+     "requirements"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://uia.no/english/studies/programmes/cybersecurity-management-master",
+    "quote": "https://uia.no/english/studies/programmes/cybersecurity-management-master | https://www.uia.no/english/studies/how-to-apply/countries/portugal.html | https://www.uia.no/english/studies/how-to-apply/language-requirements.html",
+    "fields": [
+     "deadline_is_confirmed_2027",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-22",
+  "last_checked": "2026-12-24",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "uio-informatics-information-security",
+  "name": "Informatics: Information Security (Master)",
+  "type": "tuition_free",
+  "universities": [
+   "University of Oslo (UiO)"
+  ],
+  "countries": [
+   "Noruega"
+  ],
+  "field": "Segurança da informação: sistemas seguros, ethical hacking, resposta a incidentes, gestão da segurança. Opções: Information Security; Security in Cyber-Physical Systems.",
+  "language": "Inglês (segundo o Mastersportal; não confirmado na página oficial)",
+  "duration": "2 anos (120 ECTS)",
+  "start": "2027-08",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-01",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "0 € para cidadãos UE/EEE (só taxa semestral)",
+  "funding": "Sem propinas para UE/EEE",
+  "requirements": {
+   "degree": "Licenciatura comparável à norueguesa, com especialização de pelo menos 80 ECTS, incluindo 30 ECTS de programação/algoritmos (mínimo 6 de algoritmos) e 10 ECTS de segurança da informação",
+   "gpa_min": "Média comparável a C norueguês na especialização",
+   "english": "Prova de inglês (o Mastersportal indica TOEFL iBT 90 / IELTS 6.5; por confirmar)",
+   "final_year_students_allowed": "Admissão condicional possível. Em 2024 a prova do grau concluído era exigida até 6 de agosto, e 180 ECTS ou tese aprovada não bastavam. Regras de 2027 por confirmar.",
+   "other": "68 vagas no total (2 opções)"
+  },
+  "documents": [
+   "Diploma e certificado de notas da licenciatura",
+   "Certificado do ensino secundário",
+   "Prova de inglês",
+   "Passaporte/CC"
+  ],
+  "url": "https://www.uio.no/english/studies/programmes/information-security-master/",
+  "portal": "Søknadsweb (UiO)",
+  "notes": "Programa técnico muito próximo do perfil (SOC/IR/sistemas seguros). O prazo de 1/3/2027 para UE/EEE vem do Mastersportal, porque a página oficial remete para o guia de admissão. evidence_quote: \"With a master's degree in information security you will know what it takes to build secure IT systems.\"",
+  "confidence": "medium",
+  "sources": [
+   {
+    "data": "2026-12-22",
+    "url": "https://uio.no/english/studies/programmes/information-security-master/programme-options/information-security/admission",
+    "citacao": "You must have a specialisation of at least 80 ECTS credits required by the programme.",
+    "campos": [
+     "requirements"
+    ]
+   },
+   {
+    "data": "2026-12-22",
+    "url": "https://www.mastersportal.com/studies/307721/informatics-information-security.html",
+    "citacao": "August 2027 intake: EEA/EU applicants must apply by 1 March 2027",
+    "campos": [
+     "deadline_selffunded",
+     "language",
+     "tuition_eu_selffunded"
+    ]
+   },
+   {
+    "data": "2026-12-22",
+    "url": "https://uio.no/english/studies/admission/master/conditional.html",
+    "citacao": "We need to see confirmation of a completed degree.",
+    "campos": [
+     "requirements.final_year_students_allowed"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "oslomet-acit-cyber-security",
+  "name": "Applied Computer and Information Technology (ACIT) – especialização em Cyber Security",
+  "type": "tuition_free",
+  "universities": [
+   "OsloMet – Oslo Metropolitan University"
+  ],
+  "countries": [
+   "Noruega"
+  ],
+  "field": "Cibersegurança: segurança defensiva e ofensiva, proteção de dados, avaliação de risco, ética",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "2027-08 (outono)",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-01",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "0 € para UE/EEE/EFTA. Só a taxa semestral, cerca de 1000 NOK por semestre.",
+  "funding": "Sem propinas para UE/EEE/EFTA",
+  "requirements": {
+   "degree": "Licenciatura em Computer Science/Engenharia Informática/Informática/TI ou equivalente, com pelo menos 80 ECTS de informática e pelo menos 10 ECTS de segurança de dados ou tema técnico semelhante",
+   "gpa_min": "Média mínima C",
+   "english": "Prova de inglês exigida (nota mínima por confirmar)",
+   "final_year_students_allowed": "Por confirmar",
+   "other": "1 de março para admissão antecipada e 15 de abril para admissão ordinária (UE/EEE/Suíça)"
+  },
+  "documents": [
+   "Diploma e certificado de notas",
+   "Prova de inglês",
+   "Documento de identificação"
+  ],
+  "url": "https://www.oslomet.no/en/study/tkd/cyber-security",
+  "portal": "Søknadsweb (OsloMet)",
+  "notes": "Especialização técnica gratuita para cidadãos da UE. A página mostra a estrutura para \"Fall 2026\". Prazos de 1/3 (antecipada) e 15/4 (ordinária) sem ano explícito. evidence_quote: \"For these students there are no tuition fees.\"",
+  "confidence": "medium",
+  "sources": [
+   {
+    "data": "2026-12-22",
+    "url": "https://www.oslomet.no/en/study/tkd/cyber-security",
+    "citacao": "All courses are taught in English. ... For these students there are no tuition fees.",
+    "campos": [
+     "language",
+     "tuition_eu_selffunded",
+     "requirements",
+     "deadline_selffunded"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "uc3m-master-cybersecurity",
+  "name": "Master in Cybersecurity (Máster Universitario en Ciberseguridad)",
+  "type": "low_tuition",
+  "universities": [
+   "Universidad Carlos III de Madrid (UC3M)"
+  ],
+  "countries": [
+   "Espanha"
+  ],
+  "field": "Cibersegurança (segurança de redes e sistemas, forense, criptografia)",
+  "language": "Bilingue (inglês e espanhol, conforme a unidade curricular)",
+  "duration": "1 ano (60 ECTS), aulas ao fim da tarde",
+  "start": "2027-09",
+  "applications_open": true,
+  "deadline_scholarship": "2027-04-19",
+  "deadline_selffunded": "2027-05-31",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "80 €/ECTS = 4800 € (estudantes UE). Inclui reserva de 450 € deduzida da propina. Ano a que se aplica por confirmar.",
+  "funding": "Bolsas UC3M 2027/28 (convocatória AM01-27/28): até 4 bolsas de 3000 €. A UC3M anuncia 190 bolsas de propina para 2027-2028.",
+  "requirements": {
+   "degree": "Engenharia/Engenharia Informática, Telecomunicações ou grau TIC semelhante. Outros perfis avaliados pela comissão.",
+   "gpa_min": null,
+   "english": "Nível C1 (dispensado a quem estudou em inglês)",
+   "final_year_students_allowed": "Sim, com declaração responsável e certificado de notas com média; admissão condicional, a comprovar a conclusão do grau até 30 de novembro",
+   "other": "Critérios: notas 5 pts, inglês 1, carta de motivação 0,5, outros 3,5 (experiência, disciplinas nucleares)"
+  },
+  "documents": [
+   "Certificado de notas com média",
+   "Diploma (ou declaração de conclusão)",
+   "Prova de inglês C1",
+   "Carta de motivação",
+   "CV"
+  ],
+  "url": "https://www.uc3m.es/master/cybersecurity",
+  "portal": "Candidatura online UC3M",
+  "notes": "Cumpre o critério de propina ≤5000 € para cidadãos da UE, mas é parcialmente em espanhol. Candidaturas 2027-2028 abertas (1.º período). Prazos por fases por confirmar no calendário de admissão. evidence_quote: \"Admission 2027-2028 · First admission period for Masters Programs is now open\"",
+  "confidence": "medium",
+  "sources": [
+   {
+    "data": "2026-12-22",
+    "url": "https://www.uc3m.es/master/cybersecurity",
+    "citacao": "EU students: €80/ECTS ... Bilingual ... AM01-27/28 ... 19 April 2027",
+    "campos": [
+     "tuition_eu_selffunded",
+     "language",
+     "deadline_scholarship",
+     "funding"
+    ]
+   },
+   {
+    "data": "2026-12-22",
+    "url": "https://www.uc3m.es/postgraduate/home",
+    "citacao": "Admission 2027-2028 · First admission period for Masters Programs is now open",
+    "campos": [
+     "applications_open"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "url": "https://www.uc3m.es/postgrado/admision/faqs",
+    "quote": "https://www.uc3m.es/postgrado/admision/faqs | https://www.uc3m.es/postgraduate/admission/process",
+    "fields": [
+     "deadline_selffunded",
+     "requirements"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-22",
+  "last_checked": "2026-12-24",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "oru-information-security-management",
+  "name": "Örebro – MSc Information Systems, Information Security Management",
+  "type": "tuition_free",
+  "universities": [
+   "Örebro University"
+  ],
+  "countries": [
+   "Suécia"
+  ],
+  "field": "Gestão de segurança da informação / GRC",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS), tempo inteiro",
+  "start": "2027-08 (semestre começa a 30 de agosto de 2027)",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 € (cidadãos UE/EEE isentos de propinas e de taxa de candidatura)",
+  "funding": "Sem propinas para UE. Bolsas para cidadãos UE: por confirmar.",
+  "requirements": {
+   "degree": "1.º ciclo com pelo menos 180 ECTS, dos quais pelo menos 90 em informatics, computer science ou business administration",
+   "gpa_min": null,
+   "english": "Equivalente a English 6 / English B do secundário sueco (comprovativos aceites: ver universityadmissions.se)",
+   "final_year_students_allowed": true,
+   "other": "Só 12 vagas; seleção pelo número de créditos obtidos até à data-limite de candidatura, o que pode penalizar finalistas."
+  },
+  "documents": [
+   "Transcrição oficial de todos os semestres concluídos",
+   "Declaração oficial da universidade a confirmar a inscrição no último ano",
+   "Comprovativo de inglês",
+   "Comprovativo de cidadania UE (isenção de taxa)"
+  ],
+  "url": "https://www.oru.se/english/study/master-students/masters-programmes/masters-programme-in-information-systems---information-security-management/",
+  "portal": "https://www.universityadmissions.se",
+  "notes": "URGENTE: candidatura até 15 jan. 2027 e documentos até 1 fev. 2027; resultados a 1 abr. 2027. CV, cartas de recomendação e de motivação não são considerados. As regras para finalistas são as gerais do universityadmissions.se. Datas em https://www.oru.se/english/study/master-students/how-to-apply/. evidence_quote: \"15 January 2027 Application deadline\"",
+  "confidence": "high",
+  "sources": [],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-23",
+  "last_checked": "2026-12-26",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "uni-luebeck-it-security",
+  "name": "Lübeck – MSc IT Security",
+  "type": "tuition_free",
+  "universities": [
+   "Universität zu Lübeck"
+  ],
+  "countries": [
+   "Alemanha"
+  ],
+  "field": "Segurança informática",
+  "language": "Inglês",
+  "duration": "4 semestres (120 ECTS)",
+  "start": "Semestre de inverno 2027/28 (também há entrada no semestre de verão)",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-07-15",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "0 € (a universidade não cobra propinas); acresce uma taxa semestral e 40 € de taxa única na primeira matrícula",
+  "funding": "Sem propinas. A universidade não oferece bolsas; remete para o DAAD",
+  "requirements": {
+   "degree": "Licenciatura em segurança informática ou área afim, com 28 ECTS de matemática e 60 ECTS de informática, dos quais pelo menos 12 em segurança; tese/projeto final concluído",
+   "gpa_min": "2,7 ou melhor na escala alemã",
+   "english": "B2 CEFR: IELTS 5.5; TOEFL iBT 72 (até 20/01/2026) ou 4 (desde 21/01/2026); Cambridge FCE B ou C; PTE Academic 59; TOEIC, telc B2, UNIcert II; ou licenciatura lecionada em inglês",
+   "final_year_students_allowed": null,
+   "other": "Acesso com requisitos de admissão e realização do E-Test da universidade. Verificar se a licenciatura tem os 28 ECTS de matemática."
+  },
+  "documents": [
+   "CV",
+   "Carta de motivação",
+   "Certificado de licenciatura e transcrição de notas",
+   "Tese de licenciatura (alemão ou inglês) ou resumo de 3 páginas",
+   "Formulário de elegibilidade IT Security",
+   "E-Test IT Security",
+   "Comprovativo de inglês B2"
+  ],
+  "url": "https://www2.uni-luebeck.de/en/studium/informatik-und-mathematik/it-security/masters-degree-program-it-security/",
+  "portal": "Portal de candidaturas da Universität zu Lübeck (UE); uni-assist só para candidatos não-UE",
+  "notes": "A página dá uma janela anual sem ano (1 mai. a 15 jul.); 2027-07-15 é inferência. Confirmar se aceita candidatos sem diploma final, dado que a licenciatura só termina em julho. evidence_quote: \"Winter Semester 01.05. - 15.07.\"",
+  "confidence": "medium",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.uni-luebeck.de/en/university-education/international/international-students/degree-programmes/application-documents.html",
+    "quote": "https://www.uni-luebeck.de/en/university-education/international/international-students/degree-programmes/application-documents.html | https://www.uni-luebeck.de/en/university-education/international/international-students/degree-programmes/costs-and-stipends.html | https://www.uni-luebeck.de/en/university-education/international/international-students/degree-programmes/language-proficiency.html",
+    "fields": [
+     "documents",
+     "funding",
+     "requirements",
+     "tuition_eu_selffunded"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-23",
+  "last_checked": "2026-12-24",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "upb-digital4security-cybersecurity-management-data-sovereignty",
+  "name": "Digital4Security (POLITEHNICA Bucareste) – Master Cybersecurity Management and Data Sovereignty",
+  "type": "low_tuition",
+  "universities": [
+   "National University of Science and Technology POLITEHNICA Bucharest"
+  ],
+  "countries": [
+   "Roménia"
+  ],
+  "field": "Gestão de cibersegurança, GRC e soberania de dados",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS), híbrido",
+  "start": "Por confirmar para 2027 (a edição anterior começou a 28 de setembro de 2026)",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "1200 €/ano (2400 € no total), valor da edição de 2026",
+  "funding": "Programa desenvolvido com financiamento do Digital Europe Programme; bolsas individuais por confirmar.",
+  "requirements": {
+   "degree": "Qualquer licenciatura",
+   "gpa_min": null,
+   "english": "Certificado B2, licenciatura lecionada em inglês ou disciplina de inglês com pelo menos 8/10; em alternativa, entrevista online",
+   "final_year_students_allowed": null,
+   "other": "Só cidadãos da UE e romenos; entrevista curta de admissão; cerca de 200 vagas por ano; intensivos presenciais de três semanas por semestre em Bucareste."
+  },
+  "documents": [
+   "Diploma do ensino secundário",
+   "Diploma de licenciatura",
+   "Cartão de cidadão ou passaporte",
+   "Certidão de nascimento",
+   "Certidão de casamento, se o nome diferir do dos diplomas",
+   "2 fotografias 3x4 cm"
+  ],
+  "url": "https://www.digital4security.eu/hybrid-masters",
+  "portal": "https://my.digital4security.eu/ (candidatura); após admissão, marcar a entrega presencial de documentos em https://programari.acs.upb.ro/",
+  "notes": "A edição de 2027 NÃO está anunciada e o projeto financiador termina em setembro de 2027: confirmar a continuidade. Na edição de 2026 houve uma 2.ª ronda de julho a setembro, compatível com concluir em julho, mas a equiparação de estudos demora 1 a 2 meses. evidence_quote: \"Application deadline: Friday, 11th September 2026, 22:00 CET\"",
+  "confidence": "medium",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.digital4security.eu/hybrid-masters",
+    "quote": "https://www.digital4security.eu/hybrid-masters",
+    "fields": [
+     "portal"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-23",
+  "last_checked": "2026-12-24",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "unitn-computer-science-cyber-security",
+  "name": "Trento – MSc Computer Science, Cyber Security",
+  "type": "low_tuition",
+  "universities": [
+   "Università di Trento"
+  ],
+  "countries": [
+   "Itália"
+  ],
+  "field": "Informática com especialização em cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (duração padrão de laurea magistrale; confirmar)",
+  "start": "2027-09 (por confirmar)",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Calculada pelo rendimento familiar (ISEE); intervalo de 346 € a 3345 €/ano numa página da universidade sem data, por confirmar para 2027/28",
+  "funding": "Bolsas de estudo segundo o rendimento familiar, com concurso anual próprio",
+  "requirements": {
+   "degree": "Licenciatura de pelo menos 3 anos; para diplomas estrangeiros, formação em análise matemática, álgebra linear e geometria, programação, arquitetura de computadores, probabilidades e estatística, física, redes e processamento de sinal",
+   "gpa_min": null,
+   "english": "B2",
+   "final_year_students_allowed": true,
+   "other": "Pode candidatar-se antes de concluir a licenciatura, mas tem de cumprir todos os requisitos antes da matrícula."
+  },
+  "documents": [
+   "Autodeclaração com lista de exames, créditos, datas, notas e programas",
+   "Comprovativo de inglês B2"
+  ],
+  "url": "https://corsi.unitn.it/en/computer-science-master",
+  "portal": "https://corsi.unitn.it/en/computer-science-master/enrollment/admission-europeans-and-equivalents",
+  "notes": "Datas de 2027/28 por publicar. No ciclo anterior, a candidatura para europeus decorreu de 18 mai. a 12 nov. 2026, compatível com concluir em julho. Distinto do duplo grau CSES da 28DIGITAL (já na lista), que também passa por Trento. evidence_quote: \"Application request for 2026/2027 is open until November 12 2026\"",
+  "confidence": "medium",
+  "sources": [],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-23",
+  "last_checked": "2026-12-23",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "uia-cybersecurity-engineering",
+  "name": "UiA – MSc Cybersecurity Engineering",
+  "type": "tuition_free",
+  "universities": [
+   "University of Agder (UiA)"
+  ],
+  "countries": [
+   "Noruega"
+  ],
+  "field": "Engenharia de cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Outono de 2027",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-01",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "Propinas exigidas só a cidadãos de fora da UE/EEE e da Suíça",
+  "funding": "A UiA não atribui bolsas",
+  "requirements": {
+   "degree": "Licenciatura de 3 anos em ENGENHARIA (informática/dados, eletrónica ou mecatrónica), com pelo menos 25 ECTS de matemática, 5 de estatística e 7,5 de física",
+   "gpa_min": "Média ponderada C ou melhor (escala norueguesa)",
+   "english": "IELTS Academic 6.0, TOEFL iBT 80 (ou 4 na nova escala, testes após 21 jan. 2026), PTE Academic 62 ou Cambridge (B2 First com A, C1 ou C2)",
+   "final_year_students_allowed": true,
+   "other": "Aberto apenas a candidatos da UE/EEE. RISCO DE ELEGIBILIDADE: uma licenciatura em segurança de informação pode não contar como engenharia nem ter a física e a matemática exigidas; confirmar antes de candidatar."
+  },
+  "documents": [
+   "Diploma e transcrição do ensino secundário",
+   "Diploma e transcrição da universidade",
+   "Comprovativo de inglês",
+   "Cópia do passaporte",
+   "Traduções oficiais, se aplicável"
+  ],
+  "url": "https://www.uia.no/english/studies/programmes/cybersecurity-engineering-master/index.html",
+  "portal": "https://fsweb.no/soknadsweb/login.jsf",
+  "notes": "Candidaturas de 1 fev. a 1 mar. (o prazo de 15 abr. é só para nórdicos e residentes). Finalistas: diploma final, transcrição e teste de inglês até 1 de julho; como a licenciatura termina em julho, isto pode ser impeditivo e deve ser confirmado com a UiA. evidence_quote: \"Autumn 2027 Application opens: 1 February Application deadline: 1 March\"",
+  "confidence": "medium",
+  "sources": [
+   {
+    "date": "2026-12-26",
+    "url": "https://www.uia.no/english/studies/how-to-apply/countries/portugal.html",
+    "quote": "https://www.uia.no/english/studies/how-to-apply/countries/portugal.html | https://www.uia.no/english/studies/how-to-apply/frequently-asked-questions.html | https://www.uia.no/english/studies/how-to-apply/tuition-fees/",
+    "fields": [
+     "funding",
+     "portal",
+     "tuition_eu_selffunded"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-23",
+  "last_checked": "2026-12-26",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "hs-offenburg-enits",
+  "name": "HS Offenburg – MSc Enterprise and IT Security (ENITS)",
+  "type": "tuition_free",
+  "universities": [
+   "Hochschule Offenburg"
+  ],
+  "countries": [
+   "Alemanha"
+  ],
+  "field": "Segurança informática empresarial",
+  "language": "Inglês",
+  "duration": "3 semestres (90 ECTS)",
+  "start": "Semestre de inverno 2027/28",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-07-15",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "0 € de propinas para cidadãos UE; taxa de serviço de 150 € e taxas semestrais de 170 €, por semestre",
+  "funding": "Por confirmar",
+  "requirements": {
+   "degree": "Licenciatura em informática, informática de gestão, segurança informática ou área comparável, com 210 ECTS e pelo menos 10 ECTS em segurança informática",
+   "gpa_min": "2,5 (presumivelmente escala alemã)",
+   "english": "TOEFL iBT 79 ou IELTS 6.0",
+   "final_year_students_allowed": null,
+   "other": "RISCO DE ELEGIBILIDADE: a página pede 210 ECTS e o candidato terá 180; perguntar se os 30 ECTS em falta podem ser compensados. Máximo de 25 alunos por ano."
+  },
+  "documents": [
+   "Carta de motivação",
+   "Transcrição de notas",
+   "Diploma de licenciatura",
+   "Comprovativo de inglês"
+  ],
+  "url": "https://www.hs-offenburg.de/en/studies/master/enterprise-and-it-security",
+  "portal": "Portal de candidaturas da Hochschule Offenburg (HISinOne)",
+  "notes": "A página dá o prazo anual sem ano; 2027-07-15 é inferência. Só vale a pena se a universidade aceitar 180 ECTS. evidence_quote: \"Your degree program should be worth 210 ECTS credits\"",
+  "confidence": "low",
+  "sources": [],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-23",
+  "last_checked": "2026-12-23",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "hv-master-cybersecurity",
+  "name": "University West (Högskolan Väst) – Master in Cybersecurity",
+  "type": "tuition_free",
+  "universities": [
+   "University West (Högskolan Väst)"
+  ],
+  "countries": [
+   "Suécia"
+  ],
+  "field": "Cibersegurança aplicada (sistemas ciberfísicos, IoT, indústria)",
+  "language": "Inglês",
+  "duration": "1 ano (60 ECTS)",
+  "start": "2027-08-30",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-01-15",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "0 € (cidadãos UE/EEE isentos)",
+  "funding": "Isenção de propinas e de taxa de candidatura para UE/EEE. Bolsas para cidadãos UE por confirmar.",
+  "requirements": {
+   "degree": "Licenciatura em Informática, Sistemas de Informação, Eng. Informática, TI ou equivalente (180 ECTS)",
+   "gpa_min": null,
+   "english": "Equivalente a English 6 / English level 2 (Suécia)",
+   "final_year_students_allowed": null,
+   "other": "Aceitação de finalistas por confirmar em universityadmissions.se"
+  },
+  "documents": [
+   "Os exigidos por universityadmissions.se (sem documentos específicos adicionais)"
+  ],
+  "url": "https://www.hv.se/en/education/programmes-for-international-students/education/programme/master-in-cybersecurity",
+  "portal": "https://www.universityadmissions.se",
+  "notes": "URGENTE: prazo a 15 jan. 2027. A página sueca indica outra abertura de candidaturas a 15 mar. 2027 (código HV-96545); confirmar se serve para candidatos da UE. Só 60 ECTS: verificar se chega para um eventual doutoramento. Inclui preparação para a certificação CCNA CyberOps. evidence_quote: \"EU/EEA citizens are not required to pay fees\"",
+  "confidence": "high",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.hv.se/en/education/programmes-for-international-students/education/programme/master-in-cybersecurity",
+    "quote": "Application deadline 2027-01-15",
+    "fields": [
+     "deadline_selffunded",
+     "start",
+     "tuition_eu_selffunded",
+     "requirements",
+     "documents",
+     "portal"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "url": "https://www.hv.se/utbildning/sok-program-och-kurser/utbildning/program/magister-i-cybersakerhet",
+    "quote": "Öppnar för anmälan 2027-03-15",
+    "fields": [
+     "notes",
+     "requirements.degree"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-24",
+  "last_checked": "2026-12-26",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ut-computer-science-cybersecurity",
+  "name": "University of Tartu – MSc Computer Science (especialização Cybersecurity / Cryptography)",
+  "type": "tuition_free",
+  "universities": [
+   "University of Tartu"
+  ],
+  "countries": [
+   "Estónia"
+  ],
+  "field": "Informática com especialização em cibersegurança ou criptografia e verificação",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "2027-08-30",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-15",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "0 € (cidadãos UE/EEE/Suíça)",
+  "funding": "Sem propinas para UE. Bolsas disponíveis após admissão (Instituto de Informática e University of Tartu Foundation); valores por confirmar.",
+  "requirements": {
+   "degree": "Licenciatura em Informática, TI, Eng. de Software, Sistemas de Informação ou área afim; outras áreas com pelo menos 24 ECTS de informática (programação, algoritmos e estruturas de dados)",
+   "gpa_min": null,
+   "english": "Prova de proficiência exigida; pontuação mínima 2027/28 por confirmar",
+   "final_year_students_allowed": true,
+   "other": "Seleção: 50% carta de motivação (mínimo 51/100) + 50% média. Diplomados no estrangeiro têm de provar o grau até 31 de julho."
+  },
+  "documents": [
+   "Candidatura online (DreamApply)",
+   "Carta de motivação",
+   "Diploma e suplemento ao diploma (ou transcrição mais recente)",
+   "Declaração oficial de matrícula com data prevista de conclusão (finalistas)",
+   "Prova de inglês"
+  ],
+  "url": "https://ut.ee/en/curriculum/computer-science",
+  "portal": "DreamApply (Univ. Tartu)",
+  "notes": "Candidaturas abrem a 2 de janeiro. A página dá '15 March' sem ano; os detalhes de 2027 estavam anunciados para o fim de dezembro, por isso reverificar. A lista de especializações varia na própria página: a cibersegurança surge nas perguntas da carta de motivação, mas não no texto de apresentação; confirmar. Atenção: provar o grau até 31 jul. é apertado para quem termina em julho. Programa distinto do MSc Cybersecurity do TalTech. evidence_quote: \"There is no tuition fee for EU/EEA/Swiss citizens and permanent residents\"",
+  "confidence": "high",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://ut.ee/en/curriculum/computer-science",
+    "quote": "Even if you graduate from Bachelor's studies only in the summer, you can still apply in the spring",
+    "fields": [
+     "requirements",
+     "deadline_selffunded",
+     "tuition_eu_selffunded",
+     "documents",
+     "duration",
+     "language",
+     "start"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-24",
+  "last_checked": "2026-12-24",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "uvt-cybersecurity",
+  "name": "Universidade de Vest de Timișoara – Master Cybersecurity",
+  "type": "low_tuition",
+  "universities": [
+   "Universitatea de Vest din Timișoara (UVT)"
+  ],
+  "countries": [
+   "Roménia"
+  ],
+  "field": "Cibersegurança (risco, políticas, vulnerabilidades, engenharia inversa)",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "2027-09 (dia por confirmar)",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "5600 lei/ano (cerca de 1100 €, câmbio aproximado); valor 2027/28 por confirmar",
+  "funding": "25 lugares financiados pelo Estado e 15 pagos (2026/27); acesso de cidadãos UE aos lugares financiados por confirmar",
+  "requirements": {
+   "degree": "Licenciatura (compatibilidade com o mestrado avaliada no dossiê)",
+   "gpa_min": null,
+   "english": "Certificado ou prova de competências linguísticas em inglês",
+   "final_year_students_allowed": true,
+   "other": "Avaliação do dossiê e entrevista em inglês (30%). Em 2026 a entrevista foi presencial em Timișoara."
+  },
+  "documents": [
+   "Documento de identificação",
+   "Certidão de nascimento",
+   "Diploma e suplemento, ou certificado de conclusão com transcrição (diplomados do próprio ano)",
+   "Carta de intenções",
+   "Certificado de inglês"
+  ],
+  "url": "https://admitere.uvt.ro/program/cybersecurity/",
+  "portal": "https://admitere.uvt.ro",
+  "notes": "Calendário 2027 por publicar. Referência de 2026: inscrições até 21 de julho e segunda fase em setembro, o que se ajusta a quem termina em julho. Última média de entrada em 2025: 8,79 (financiado) e 8,49 (pago), em 10. Finalistas: aceitam certificado de conclusão do ano corrente, não candidatura antes de concluir. evidence_quote: \"Cuantum anual taxă de studii 5600 lei\"",
+  "confidence": "medium",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://admitere.uvt.ro/program/cybersecurity/",
+    "quote": "Cuantum anual taxă de studii 5600 lei",
+    "fields": [
+     "tuition_eu_selffunded",
+     "duration",
+     "language",
+     "documents",
+     "requirements"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "url": "https://info.uvt.ro/admitere-master/",
+    "quote": "Cybersecurity cu predare în limba engleză 25 locuri cu finanțare de la bugetul de stat",
+    "fields": [
+     "funding",
+     "language",
+     "notes"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-24",
+  "last_checked": "2026-12-24",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ubb-cyber-security",
+  "name": "Babeș-Bolyai (Cluj-Napoca) – Master Cyber Security",
+  "type": "low_tuition",
+  "universities": [
+   "Universitatea Babeș-Bolyai (UBB)"
+  ],
+  "countries": [
+   "Roménia"
+  ],
+  "field": "Cibersegurança: criptografia, auditoria e risco, software seguro, cloud",
+  "language": "Inglês",
+  "duration": "4 semestres (cerca de 120 ECTS)",
+  "start": "Outono de 2027 (por confirmar)",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "6400 lei/ano em 2026/27 (cerca de 1250 €, câmbio aproximado); 2027/28 por confirmar",
+  "funding": "Existem lugares financiados pelo Estado; elegibilidade de cidadãos UE por confirmar. Candidatura: 350 lei em 2026.",
+  "requirements": {
+   "degree": "Licenciatura em Informática ou área afim",
+   "gpa_min": null,
+   "english": "Proficiência em inglês (nível por confirmar)",
+   "final_year_students_allowed": null,
+   "other": "Exame ou processo de admissão da faculdade; formato 2027 por confirmar"
+  },
+  "documents": [
+   "Por confirmar"
+  ],
+  "url": "https://www.cs.ubbcluj.ro/cyber-master/",
+  "portal": "https://www.cs.ubbcluj.ro",
+  "notes": "Tem duas vias: a europeia (EIT Digital), ligada à 28DIGITAL Master School que já está na lista, e a nacional, com admissão direta na UBB. A novidade é a via nacional; as propinas indicadas são as gerais da UBB e podem não se aplicar à via EIT. Confirmar se o duplo diploma só existe na via EIT. evidence_quote: \"for inquiries about admission on the national path\"",
+  "confidence": "medium",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.cs.ubbcluj.ro/cyber-master/",
+    "quote": "for inquiries about admission on the national path",
+    "fields": [
+     "field",
+     "language",
+     "duration",
+     "requirements",
+     "notes"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "url": "https://www.ubbcluj.ro/en/taxe/files/2026-2027/EN%20Regulament%20privind%20taxe%20de%20admitere_scolarizare_finalizare%20a%20studiilor%202026-2027.pdf",
+    "quote": "All master’s degrees in the field of Computer Science (6,400 lei, cidadãos RO/UE/EEE)",
+    "fields": [
+     "tuition_eu_selffunded",
+     "funding"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-24",
+  "last_checked": "2026-12-24",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "lu-cybersecurity-management",
+  "name": "University of Latvia – Cybersecurity Management (Professional Master)",
+  "type": "low_tuition",
+  "universities": [
+   "University of Latvia (Latvijas Universitāte)"
+  ],
+  "countries": [
+   "Letónia"
+  ],
+  "field": "Gestão da cibersegurança e governação da segurança da informação (GRC)",
+  "language": "Inglês",
+  "duration": "2,5 anos (5 semestres, 150 ECTS)",
+  "start": "2027-09",
+  "applications_open": true,
+  "deadline_scholarship": "2027-07-07",
+  "deadline_selffunded": "2027-07-31",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "4000 €/ano (2027/28)",
+  "funding": "6 lugares financiados pelo Estado, abertos a cidadãos UE (prazo 7 jul. 2027, com exame de admissão); 40 lugares pagos",
+  "requirements": {
+   "degree": "Licenciatura académica em Ciências Sociais ou TIC; outras áreas com 2 anos de experiência relevante",
+   "gpa_min": null,
+   "english": "Prova de proficiência em inglês (nível para estrangeiros por confirmar)",
+   "final_year_students_allowed": false,
+   "other": "Lugares financiados: entrevista em inglês, apresentação do tema de tese, experiência e motivação"
+  },
+  "documents": [
+   "Formulário online",
+   "CV",
+   "Diploma no original e cópia notarial em inglês",
+   "Transcrição e suplemento ao diploma, com tradução notarial em inglês",
+   "Prova de inglês"
+  ],
+  "url": "https://www.lu.lv/en/studies/study-programmes-1/masters-study-programmes/cybersecurity-management-en-25-years/",
+  "portal": "https://apply.lu.lv",
+  "notes": "RISCO: não aceitam candidatura com resultados provisórios; é preciso ter o diploma ou os resultados finais. Quem termina em julho de 2027 dificilmente cumpre 7 jul. (lugar financiado) e fica à justa para 31 jul. deadline_scholarship corresponde aos lugares financiados pelo Estado. evidence_quote: \"State-funded study places - 6, study places for tuition fee - 40\"",
+  "confidence": "high",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.lu.lv/en/studies/study-programmes-1/masters-study-programmes/cybersecurity-management-en-25-years/",
+    "quote": "4000 EUR for EU/EEA/Swiss citizens",
+    "fields": [
+     "tuition_eu_selffunded",
+     "funding",
+     "duration",
+     "language",
+     "requirements",
+     "deadline_scholarship"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "url": "https://www.lu.lv/en/admissions/degree-studies/",
+    "quote": "EU, EEA and Swiss citizens: 31 July 2027",
+    "fields": [
+     "deadline_selffunded",
+     "deadline_scholarship",
+     "documents",
+     "requirements.final_year_students_allowed"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-24",
+  "last_checked": "2026-12-24",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "leiden-csm-cybersecurity-governance",
+  "name": "Leiden University – MSc Crisis and Security Management, Cybersecurity Governance",
+  "type": "low_tuition",
+  "universities": [
+   "Leiden University"
+  ],
+  "countries": [
+   "Países Baixos"
+  ],
+  "field": "Governação e políticas de cibersegurança",
+  "language": "Inglês (por confirmar; exige IELTS)",
+  "duration": "Por confirmar",
+  "start": "2027-09",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-05-15",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "2771 €/ano (2027/28, propina legal)",
+  "funding": "Por confirmar",
+  "requirements": {
+   "degree": "Licenciatura de universidade de investigação com pelo menos 30 ECTS em governação, crise ou segurança e 20 ECTS em métodos de investigação empírica",
+   "gpa_min": null,
+   "english": "IELTS Academic 6.5 (mínimo 6.0 por componente), com menos de 2 anos",
+   "final_year_students_allowed": true,
+   "other": "Até 5 ECTS em falta podem ser compensados com 3 MOOCs"
+  },
+  "documents": [
+   "Diplomas e transcrições (traduzidos se necessário)",
+   "Data prevista de conclusão e lista de disciplinas em falta (finalistas)",
+   "Prova de inglês (pode seguir depois)",
+   "Placement letter em inglês (opcional, recomendada)"
+  ],
+  "url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/crisis-and-security-management/cybersecurity-governance",
+  "portal": "Studielink (código 60417) e uSis",
+  "notes": "Encaixe incerto: uma licenciatura tecnológica pode não reunir os 30 ECTS de governação/segurança nem os 20 ECTS de métodos; verificar o plano de estudos antes de investir. O prazo de 15 de maio (quem não precisa de visto) não traz ano na página. evidence_quote: \"The tuition fee for this programme is €2,771 for the academic year 2027-2028\"",
+  "confidence": "medium",
+  "sources": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/crisis-and-security-management/cybersecurity-governance/admission-and-application/tuition-fees",
+    "quote": "The tuition fee for this programme is €2,771 for the academic year 2027-2028",
+    "fields": [
+     "tuition_eu_selffunded"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/crisis-and-security-management/cybersecurity-governance/admission-and-application/application-deadlines",
+    "quote": "you must apply for admission before 15 May",
+    "fields": [
+     "deadline_selffunded",
+     "start"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/crisis-and-security-management/cybersecurity-governance/admission-and-application/admission-requirements",
+    "quote": "at least 30 ECTS obtained from courses in the fields of governance, crisis or security related knowledge",
+    "fields": [
+     "requirements"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/crisis-and-security-management/cybersecurity-governance/admission-and-application/required-documents",
+    "quote": "Digital copies of diplomas and transcripts are initially required.",
+    "fields": [
+     "documents",
+     "requirements.final_year_students_allowed"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-24",
+  "last_checked": "2026-12-24",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ustp-cyber-security-resilience",
+  "name": "USTP St. Pölten – MSc Cyber Security and Resilience",
+  "type": "low_tuition",
+  "universities": [
+   "USTP – University of Applied Sciences St. Pölten"
+  ],
+  "countries": [
+   "Áustria"
+  ],
+  "field": "Cibersegurança: segurança de sistemas e redes, forense digital, auditoria, GRC e ciber-resiliência",
+  "language": "Inglês",
+  "duration": "4 semestres (120 ECTS), tempo inteiro/dual",
+  "start": "Semestre de inverno 2027/28",
+  "applications_open": true,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-05-31",
+  "deadline_is_confirmed_2027": true,
+  "tuition_eu_selffunded": "363,36 €/semestre (cerca de 727 €/ano) + quota da associação de estudantes",
+  "funding": "Nenhuma bolsa específica identificada para cidadãos da UE; componente dual com projetos em empresas parceiras",
+  "requirements": {
+   "degree": "Licenciatura de 180 ECTS com pelo menos 60 ECTS de informática (sistemas operativos, redes, engenharia de software, bases de dados)",
+   "gpa_min": null,
+   "english": "B2",
+   "final_year_students_allowed": null,
+   "other": "Cerca de 30 vagas por ano; alemão não exigido neste curso"
+  },
+  "documents": [
+   "Candidatura e anexos na plataforma online da USTP (lista exata por confirmar)"
+  ],
+  "url": "https://www.ustp.at/en/study-programmes/computer-science-security/cyber-security-and-resilience",
+  "portal": "Candidatura online da USTP (a partir da página do curso)",
+  "notes": "evidence_quote: \"01/10/2026 - 31/05/2027\" (prazo da ronda principal). O prazo de 01/02/2027 aplica-se a nacionais de países terceiros, não a cidadãos da UE. É preciso confirmar que a licenciatura soma 60 ECTS nas áreas pedidas e se aceitam finalistas (termina em jul. 2027).",
+  "confidence": "high",
+  "sources": [
+   {
+    "data": "2026-12-26",
+    "url": "https://www.ustp.at/en/study-programmes/computer-science-security/cyber-security-and-resilience",
+    "citação": "01/10/2026 - 31/05/2027",
+    "campos": [
+     "deadline_selffunded",
+     "applications_open",
+     "start",
+     "language",
+     "duration",
+     "tuition_eu_selffunded"
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "url": "https://www.ustp.at/de/mediathek/pdfs/folder/folder-cyber-security-and_resilience.pdf/@@download/file/Folder-Master-Cyber-Security-and-Resilience.pdf",
+    "citação": "English language proficiency at B2 level",
+    "campos": [
+     "requirements",
+     "field",
+     "tuition_eu_selffunded",
+     "duration"
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "url": "https://www.ustp.at/en/study-programmes/how-to-apply/general-admission-requirements-bachelor-master",
+    "citação": "Only English level B2 is required.",
+    "campos": [
+     "requirements.english"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-26",
+  "last_checked": "2026-12-26",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ntnu-digital-infrastructure-cyber-security",
+  "name": "NTNU – MSc Digital Infrastructure and Cyber Security (Trondheim)",
+  "type": "tuition_free",
+  "universities": [
+   "NTNU – Norwegian University of Science and Technology"
+  ],
+  "countries": [
+   "Noruega"
+  ],
+  "field": "Infraestruturas digitais, redes e cibersegurança",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Outono de 2027 (data por confirmar)",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-03-01",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Sem propinas para cidadãos UE/EEE; taxa semestral por confirmar",
+  "funding": "Isenção de propinas para cidadãos UE/EEE; nenhuma bolsa de subsistência identificada",
+  "requirements": {
+   "degree": "Licenciatura em telemática, tecnologia da comunicação, computadores, informática, telecomunicações ou equivalente, com pelo menos 80 créditos nas áreas exigidas",
+   "gpa_min": "Média equivalente a C na escala norueguesa",
+   "english": "Requisito geral da NTNU para candidatos internacionais (IELTS, TOEFL ou Pearson); teste com menos de 2 anos; nota mínima por confirmar",
+   "final_year_students_allowed": true,
+   "other": "Pelo menos 20 créditos de matemática/estatística (5 de estatística ou probabilidades), 10 de programação e 5 de redes/comunicações"
+  },
+  "documents": [
+   "Página de identificação do passaporte",
+   "Diploma e notas do ensino secundário",
+   "Certificados e notas do ensino superior",
+   "Comprovativo de inglês",
+   "CV",
+   "Finalistas: notas até à data e carta de confirmação individual da universidade"
+  ],
+  "url": "https://www.ntnu.edu/studies/mstcnns",
+  "portal": "Søknadsweb (NTNU)",
+  "notes": "evidence_quote: \"The final deadline to upload the completed degree and full transcript to Søknadsweb is 1 August.\" A página indica 1 de fevereiro a 1 de março para candidatos da UE, sem ano: 2027-03-01 é estimativa. É um curso diferente do MSc Information Security (Gjøvik) já na lista. Risco principal: os 20 créditos de matemática/estatística. O diploma tem de ser carregado até 1 de agosto, prazo apertado para quem termina em julho.",
+  "confidence": "high",
+  "sources": [
+   {
+    "data": "2026-12-26",
+    "url": "https://www.ntnu.edu/studies/mstcnns/admission",
+    "citação": "at least 20 credits, with at least 5 credits within statistics or probability theory",
+    "campos": [
+     "deadline_selffunded",
+     "requirements",
+     "documents"
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "url": "https://www.ntnu.edu/studies/mstcnns",
+    "citação": "Full time, 2 years",
+    "campos": [
+     "duration",
+     "language"
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "url": "https://www.ntnu.edu/studies/tuition-fees",
+    "citação": "Citizens of an EU/EEA country or Switzerland",
+    "campos": [
+     "tuition_eu_selffunded",
+     "funding"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-26",
+  "last_checked": "2026-12-26",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "unica-computer-engineering-cybersecurity-ai",
+  "name": "Università di Cagliari – MSc Computer Engineering, Cybersecurity and Artificial Intelligence",
+  "type": "low_tuition",
+  "universities": [
+   "Università degli Studi di Cagliari"
+  ],
+  "countries": [
+   "Itália"
+  ],
+  "field": "Cibersegurança, inteligência artificial e engenharia informática",
+  "language": "Inglês",
+  "duration": "2 anos (120 ECTS)",
+  "start": "Outono de 2027 (data por confirmar)",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-06-05",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "0 a 3447,10 €/ano conforme o rendimento familiar (ISEE), + 16 €/ano de imposto de selo; pode acrescer taxa regional (documento de jan. 2026)",
+  "funding": "Isenção no 1.º ano com ISEE até 24 335,11 €; quem tem ou é elegível para bolsa regional ERSU não paga a taxa de inscrição",
+  "requirements": {
+   "degree": "Licenciatura ou grau de três anos adequado, com pelo menos 12 ECTS em matemática/física e 36 ECTS em informática/eng. da informação (18 deles em informática)",
+   "gpa_min": "Não é mínimo de acesso: 92/110 ou equivalente num grau técnico-científico é considerado preparação adequada; nos restantes casos há prova",
+   "english": "B2 (certificado dispensado se a licenciatura foi lecionada sobretudo em inglês)",
+   "final_year_students_allowed": true,
+   "other": "Finalistas podem inscrever-se condicionalmente; pedido de verificação da preparação pessoal obrigatório"
+  },
+  "documents": [
+   "Formulário online",
+   "CV",
+   "Notas, créditos e programas das cadeiras",
+   "Comprovativo de inglês B2"
+  ],
+  "url": "https://web.unica.it/unica/en/crs_70_90.page",
+  "portal": "Esse3 (www.unica.it) e formulário de pré-avaliação para candidatos do estrangeiro",
+  "notes": "evidence_quote: \"Language of teaching delivery English\". Só há prazo antigo: 5 de junho de 2026, na página para candidatos do estrangeiro; 2027-06-05 é estimativa e a página não esclarece se essa via se aplica a cidadãos da UE. Requisitos lidos no regulamento de 2025/26. O curso consta da base CyberHEAD da ENISA, segundo a própria página.",
+  "confidence": "medium",
+  "sources": [
+   {
+    "data": "2026-12-26",
+    "url": "https://web.unica.it/unica/protected/503124/0/def/ref/DOC503117/",
+    "citação": "Language of teaching delivery English",
+    "campos": [
+     "language",
+     "duration",
+     "requirements",
+     "portal"
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "url": "https://web.unica.it/unica/en/crs_70_90_futuri_studenti.page",
+    "citação": "the 5th of June 2026",
+    "campos": [
+     "deadline_selffunded",
+     "documents"
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "url": "https://en.unica.it/sites/international/files/2026-01/Enrollment%20fees%20University%20of%20Cagliari%202026.pdf",
+    "citação": "range between 0 and 3447.10 €/year",
+    "campos": [
+     "tuition_eu_selffunded",
+     "funding"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-26",
+  "last_checked": "2026-12-26",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "uga-grenoble-inp-cysec",
+  "name": "Univ. Grenoble Alpes / Grenoble INP-Ensimag – Master Cybersecurity (CySec)",
+  "type": "low_tuition",
+  "universities": [
+   "Université Grenoble Alpes",
+   "Grenoble INP – Ensimag"
+  ],
+  "countries": [
+   "França"
+  ],
+  "field": "Cibersegurança e criptologia",
+  "language": "Inglês (confirmar para o M1 escolhido)",
+  "duration": "2 anos (M1 + M2); a especialização em cibersegurança é o M2",
+  "start": "Outono de 2027 (data por confirmar)",
+  "applications_open": false,
+  "deadline_scholarship": null,
+  "deadline_selffunded": "2027-07-01",
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "255 €/ano em 2026/27; valor de 2027/28 e taxa CVEC por confirmar",
+  "funding": "Nenhuma bolsa específica de cibersegurança identificada",
+  "requirements": {
+   "degree": "Licenciatura de 3 anos/180 ECTS em ciências ou engenharia com cadeiras de computação; preferência a Informática/Eng. Informática",
+   "gpa_min": "Sem mínimo publicado para Portugal; avaliação caso a caso",
+   "english": "B2; por exemplo IELTS 6.0 ou TOEFL iBT 78 (declaração de ensino em inglês não é aceite)",
+   "final_year_students_allowed": true,
+   "other": "Matemática (álgebra, probabilidades, aritmética) exigida nas opções; as páginas divergem sobre o M1 a escolher (Applied Mathematics ou MoSIG)"
+  },
+  "documents": [
+   "Diplomas mais recentes (tradução em francês ou inglês)",
+   "Notas de todos os estudos superiores",
+   "Notas do ano em curso e data prevista das notas finais",
+   "Certificado de inglês",
+   "Até três cartas de recomendação"
+  ],
+  "url": "https://relint.imag.fr/MainEn/Programs",
+  "portal": "https://applicationform.grenoble-inp.fr/FSA/79?lang=en",
+  "notes": "evidence_quote: \"Applications of candidates with bachelor in Computer Science or Computer Engineering will be preferably considered.\" A plataforma abre a 1 de janeiro de 2027. Datas de 2027 das comissões: 14 jan., 4 fev., 11 mar., 15 abr., 4 mai., 27 mai., 17 jun. e 6 jul.; pedem a candidatura pelo menos 5 dias antes. O 2027-07-01 é calculado a partir da última comissão, não é um prazo publicado: convém candidatar-se bem antes. Antes de concorrer, perguntar que M1 dá acesso ao CySec a um licenciado em Tecnologias Digitais.",
+  "confidence": "medium",
+  "sources": [
+   {
+    "data": "2026-12-26",
+    "url": "https://relint.imag.fr/MainEn/Admission",
+    "citação": "You can submit up to three recommendation letters.",
+    "campos": [
+     "applications_open",
+     "deadline_selffunded",
+     "documents",
+     "requirements.final_year_students_allowed"
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "url": "https://relint.imag.fr/MainEn/Requirements",
+    "citação": "The minimum requirement is to have earned at least the equivalent of 180 ECTS credits",
+    "campos": [
+     "requirements"
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "url": "https://relint.imag.fr/MainEn/Tuition",
+    "citação": "will pay €255 for a master's degree (M1 and M2)",
+    "campos": [
+     "tuition_eu_selffunded"
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "url": "https://relint.imag.fr/MainEn/Programs",
+    "citação": "This 2-year Master of Science",
+    "campos": [
+     "duration"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-26",
+  "last_checked": "2026-12-26",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "ispgaya-ciberseguranca-auditoria",
+  "name": "ISPGAYA – Mestrado em Cibersegurança e Auditoria de Sistemas Informáticos",
+  "type": "portugal",
+  "universities": [
+   "Instituto Superior Politécnico Gaya"
+  ],
+  "countries": [
+   "Portugal"
+  ],
+  "field": "Cibersegurança e auditoria de sistemas informáticos",
+  "language": "Por confirmar (provavelmente português)",
+  "duration": "4 semestres (120 ECTS), pós-laboral",
+  "start": "Outono de 2027 (por confirmar)",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Por confirmar. A página internacional indica 3840 € («Fee», sem dizer se é anual ou total), 200 € de candidatura e 300 € de inscrição; pode não se aplicar a estudantes nacionais",
+  "funding": null,
+  "requirements": {
+   "degree": "Licenciatura em Engenharia Informática ou áreas afins (TI, software, redes, telecomunicações)",
+   "gpa_min": null,
+   "english": null,
+   "final_year_students_allowed": null,
+   "other": "Na página internacional, seriação com 50% da média de licenciatura e 50% do currículo"
+  },
+  "documents": [
+   "CV Europass",
+   "Documento de identificação",
+   "Certificados de habilitações",
+   "Carta de motivação"
+  ],
+  "url": "https://ispgaya.pt/en/ensino/oferta-formativa/mestrados/cybersecurity-and-computer-systems-auditing",
+  "portal": "Candidatura online do ISPGAYA",
+  "notes": "evidence_quote: \"Accreditation Period: 6 Years\". Acreditação A3ES publicada a 09/06/2021 por 6 anos: termina por volta de meados de 2027, por isso confirmar a renovação. Só há datas antigas, da via internacional (2.ª fase de 16/03 a 29/05/2026); sem calendário para estudantes nacionais, não se estimou prazo. Os documentos listados são também os da via internacional.",
+  "confidence": "medium",
+  "sources": [
+   {
+    "data": "2026-12-26",
+    "url": "https://ispgaya.pt/en/ensino/oferta-formativa/mestrados/cybersecurity-and-computer-systems-auditing",
+    "citação": "Accreditation Period: 6 Years",
+    "campos": [
+     "requirements.degree",
+     "duration"
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "url": "https://international.ispgaya.pt/en/ensino/masters/cybersecurity-and-computer-systems-auditing/candidaturas",
+    "citação": "16/03/2026 a 29/05/2026",
+    "campos": [
+     "tuition_eu_selffunded",
+     "documents",
+     "requirements.other"
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "url": "https://www.dges.gov.pt/simges/public/www/cursos/7418",
+    "citação": "09-06-2021",
+    "campos": [
+     "name",
+     "universities",
+     "duration"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-26",
+  "last_checked": "2026-12-26",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ },
+ {
+  "id": "isla-gaia-mei-ciberseguranca-defesa-digital",
+  "name": "ISLA (Instituto Politécnico de Gestão e Tecnologia) – Mestrado em Engenharia Informática, especialização em Cibersegurança e Defesa Digital",
+  "type": "portugal",
+  "universities": [
+   "ISLA – Instituto Politécnico de Gestão e Tecnologia"
+  ],
+  "countries": [
+   "Portugal"
+  ],
+  "field": "Engenharia informática com especialização em cibersegurança e defesa digital",
+  "language": "Por confirmar (provavelmente português)",
+  "duration": "120 ECTS (duração por confirmar)",
+  "start": "Por confirmar",
+  "applications_open": null,
+  "deadline_scholarship": null,
+  "deadline_selffunded": null,
+  "deadline_is_confirmed_2027": false,
+  "tuition_eu_selffunded": "Por confirmar",
+  "funding": null,
+  "requirements": {
+   "degree": null,
+   "gpa_min": null,
+   "english": null,
+   "final_year_students_allowed": null,
+   "other": "Condições de acesso não encontradas"
+  },
+  "documents": [],
+  "url": "https://dges.gov.pt/simges/public/www/cursos/17112",
+  "portal": "https://www.islagaia.pt/pt/candidaturas",
+  "notes": "evidence_quote: \"Com Acreditação\". Mestrado recente: acreditação A3ES publicada a 09-12-2025 no registo da DGES. O site do ISLA não mostrou o curso, prazos nem propinas nas páginas consultadas; confirmar se abre em 2027/28.",
+  "confidence": "low",
+  "sources": [
+   {
+    "data": "2026-12-26",
+    "url": "https://dges.gov.pt/simges/public/www/cursos/17112",
+    "citação": "Com Acreditação",
+    "campos": [
+     "name",
+     "universities",
+     "field",
+     "duration"
+    ]
+   }
+  ],
+  "cycle": "2027/28",
+  "first_seen": "2026-12-26",
+  "last_checked": "2026-12-26",
+  "fit": 3,
+  "eligibility": "atencao",
+  "eligibility_notes": "Por avaliar com o teu perfil."
+ }
+]
